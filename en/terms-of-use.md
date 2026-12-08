@@ -24,6 +24,7 @@ These Terms of Use ("Terms") are an agreement between you and **Viktoriia Kinzia
 2.2. You are responsible for all activity under your account. Tell us immediately at **v.kinzyabulatova22@gmail.com** if you suspect unauthorised access.
 2.3. One person, one account. Accounts are personal and may not be sold, transferred or shared.
 2.4. You may delete your account at any time in the Game (*Settings → Account → Delete account*) or as described on our [account deletion page](delete-account.md).
+2.5. **Guest mode.** You may play as a guest without creating an account. Guest progress, currency and purchases are stored only on your device and are **not** backed up: they will be lost if you uninstall the Game, clear its data, lose or change your device, and we cannot restore them. To keep your progress across devices, create an account. [CONFIRM THAT A GUEST CAN LINK AN ACCOUNT]
 
 ## 3. Licence
 

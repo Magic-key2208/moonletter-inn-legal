@@ -31,6 +31,7 @@ If you do not agree with this Policy, please do not use the Services.
 - **Account data (Google sign-in):** if you sign in with Google, we receive your Google account identifier, email address and, if available, your name and profile picture. We do not receive your Google password.
 - **Support requests:** the content of messages you send us and your contact details.
 - **Age confirmation:** your answer to the age check shown before sign-up (we do not ask for a document).
+- **Guest mode:** you can play without an account. In guest mode we do not ask for your email or name; your progress is stored **only on your device**. If you uninstall the Game, clear its data or change your device, guest progress cannot be restored. Device, usage and advertising data described in Section 2.2 are still collected in guest mode. You can create an account later to save your progress [CONFIRM THAT A GUEST CAN LINK AN ACCOUNT].
 
 ### 2.2 Data collected automatically
 - **Game data:** in-game progress, story choices, saves, settings, in-game currency balance, items and achievements.
@@ -98,7 +99,7 @@ Our providers may process data outside your country, including in the United Sta
 - **Crash logs:** up to [90] days.
 - **Support messages:** up to [2] years after the request is closed.
 - **Backups:** deleted data may remain in encrypted backups for up to [30] additional days.
-- **Inactive guest/unregistered data:** [DEFINE, e.g. deleted after 24 months of inactivity].
+- **Guest progress:** stored only on your device; we do not keep a copy. Identifiers and analytics linked to a guest installation follow the analytics and crash-log periods above.
 
 ## 8. Deleting your account
 

@@ -26,6 +26,7 @@ Bu Kullanım Koşulları («Koşullar»), **Moonletter Inn** mobil oyunu («Oyun
 2.2. Hesabınızdaki tüm işlemlerden siz sorumlusunuz. Yetkisiz erişimden şüphelenirseniz hemen **v.kinzyabulatova22@gmail.com** adresine bildirin.
 2.3. Bir kişi, bir hesap. Hesaplar kişiseldir; satılamaz, devredilemez veya paylaşılamaz.
 2.4. Hesabınızı istediğiniz zaman Oyunda (*Ayarlar → Hesap → Hesabı sil*) veya [hesap silme sayfasında](delete-account.md) açıklandığı şekilde silebilirsiniz.
+2.5. **Misafir modu.** Hesap oluşturmadan misafir olarak oynayabilirsiniz. Misafirin ilerlemesi, oyun içi parası ve satın almaları yalnızca cihazda saklanır ve **yedeklenmez**: Oyunu kaldırırsanız, verilerini silerseniz, cihazınızı kaybeder veya değiştirirseniz kaybolur ve bunları geri yükleyemeyiz. İlerlemenizi cihazlar arasında korumak için hesap oluşturun. [MİSAFİRİN HESAP BAĞLAYABİLDİĞİNİ KONTROL EDİN]
 
 ## 3. Lisans
 

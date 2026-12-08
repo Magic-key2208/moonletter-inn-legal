@@ -26,6 +26,7 @@ Estes Termos de Uso (“Termos”) são um contrato entre você e **Viktoriia Ki
 2.2. Você é responsável por toda a atividade na sua conta. Avise-nos imediatamente em **v.kinzyabulatova22@gmail.com** se suspeitar de acesso não autorizado.
 2.3. Uma pessoa, uma conta. A conta é pessoal e não pode ser vendida, transferida ou compartilhada.
 2.4. Você pode excluir sua conta a qualquer momento no Jogo (*Configurações → Conta → Excluir conta*) ou como descrito na [página de exclusão de conta](delete-account.md).
+2.5. **Modo convidado.** Você pode jogar como convidado, sem criar conta. O progresso, a moeda e as compras do convidado ficam salvos somente no aparelho e **não** têm cópia de segurança: serão perdidos se você desinstalar o Jogo, apagar os dados dele, perder ou trocar de aparelho, e não poderemos recuperá-los. Para manter o progresso entre aparelhos, crie uma conta. [CONFIRMAR QUE O CONVIDADO PODE VINCULAR UMA CONTA]
 
 ## 3. Licença
 
