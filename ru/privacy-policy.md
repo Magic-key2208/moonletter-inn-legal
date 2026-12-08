@@ -80,7 +80,7 @@ lang: ru
 | Google Firebase (Authentication, Firestore/Database, Analytics, Crashlytics, Cloud Messaging) [УДАЛИТЬ НЕИСПОЛЬЗУЕМЫЕ] | Вход, хранение данных, аналитика, отчёты о сбоях, push-уведомления | https://firebase.google.com/support/privacy |
 | Google Play Billing / Apple App Store | Платежи и возвраты | https://policies.google.com/privacy · https://www.apple.com/legal/privacy/ |
 | Unity Ads и медиация Unity LevelPlay (Unity Technologies / ironSource) | Rewarded-реклама, медиация, ограничение частоты показов, защита от мошенничества, измерение | https://unity.com/legal/game-player-and-app-user-privacy-policy |
-| Рекламные сети, подключённые через медиацию LevelPlay (список может меняться; сейчас: [СПИСОК СЕТЕЙ, ВКЛЮЧЁННЫХ В LEVELPLAY, или «только Unity Ads»]) | Rewarded-реклама | См. политику каждой сети |
+| Рекламные сети, подключённые через медиацию LevelPlay (список может меняться; сейчас: Unity Ads и ironSource Ads, обе принадлежат Unity) | Rewarded-реклама | См. политику каждой сети |
 | [ДРУГИЕ SDK: например AppsFlyer/Adjust, хостинг сервера, сервис поддержки] | [ЦЕЛЬ] | [ССЫЛКА] |
 
 - **Рекламным партнёрам**, действующим как самостоятельные контролёры и собирающим данные через свои SDK, как описано в разделе 4 и в их собственных политиках.

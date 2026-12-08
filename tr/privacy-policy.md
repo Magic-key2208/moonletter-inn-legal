@@ -81,7 +81,7 @@ Kişisel verilerinizi para karşılığında **satmayız**. Verileri yalnızca �
 | Google Firebase (Authentication, Firestore/Database, Analytics, Crashlytics, Cloud Messaging) [KULLANILMAYANLARI KALDIRIN] | Giriş, veri depolama, analitik, çökme raporları, anlık bildirimler | https://firebase.google.com/support/privacy |
 | Google Play Billing / Apple App Store | Ödemeler ve iadeler | https://policies.google.com/privacy · https://www.apple.com/legal/privacy/ |
 | Unity Ads ve Unity LevelPlay aracılık platformu (Unity Technologies / ironSource) | Ödüllü reklamlar, reklam aracılığı, gösterim sıklığı sınırlama, dolandırıcılığın önlenmesi, reklam ölçümü | https://unity.com/legal/game-player-and-app-user-privacy-policy |
-| LevelPlay aracılığıyla bağlanan reklam ağları (liste değişebilir; şu an: [LEVELPLAY’DE ETKİN AĞLARIN LİSTESİ veya «yalnızca Unity Ads»]) | Ödüllü reklamlar | Her ağın kendi gizlilik politikası |
+| LevelPlay aracılığıyla bağlanan reklam ağları (liste değişebilir; şu an: Unity Ads ve ironSource Ads, ikisi de Unity’ye aittir) | Ödüllü reklamlar | Her ağın kendi gizlilik politikası |
 | [DİĞER SDK’LAR, varsa] | [AMAÇ] | [BAĞLANTI] |
 
 - 4. bölümde ve kendi gizlilik politikalarında açıklandığı şekilde SDK’ları aracılığıyla veri toplayabilen, bağımsız veri sorumlusu olarak hareket eden **reklam ortakları**.

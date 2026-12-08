@@ -82,7 +82,7 @@ O Jogo exibe **apenas anúncios em vídeo premiados, e somente quando você esco
 | Google Firebase (Authentication, Firestore/Database, Analytics, Crashlytics, Cloud Messaging) [REMOVER OS NÃO USADOS] | Login, armazenamento, análise, relatórios de falhas, notificações push | https://firebase.google.com/support/privacy |
 | Google Play Billing / Apple App Store | Pagamentos e reembolsos | https://policies.google.com/privacy · https://www.apple.com/legal/privacy/ |
 | Unity Ads e mediação Unity LevelPlay (Unity Technologies / ironSource) | Anúncios premiados, mediação, limite de frequência, prevenção de fraude, medição | https://unity.com/legal/game-player-and-app-user-privacy-policy |
-| Redes de anúncios conectadas pela mediação LevelPlay (a lista pode mudar; atualmente: [LISTA DE REDES ATIVAS NO LEVELPLAY, ou “somente Unity Ads”]) | Anúncios premiados | Ver a política de cada rede |
+| Redes de anúncios conectadas pela mediação LevelPlay (a lista pode mudar; atualmente: Unity Ads e ironSource Ads, ambas da Unity) | Anúncios premiados | Ver a política de cada rede |
 | [OUTROS SDKs, se houver] | [FINALIDADE] | [LINK] |
 
 - **Parceiros de publicidade** que atuam como controladores independentes e podem coletar dados por meio de seus SDKs, conforme a seção 4 e suas próprias políticas.

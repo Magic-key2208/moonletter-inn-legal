@@ -80,7 +80,7 @@ We do **not sell** your personal data for money. We share data only with:
 | Google Firebase (Authentication, Firestore/Database, Analytics, Crashlytics, Cloud Messaging) [REMOVE THOSE NOT USED] | Sign-in, data storage, analytics, crash reports, push notifications | https://firebase.google.com/support/privacy |
 | Google Play Billing / Apple App Store | Payments and refunds | https://policies.google.com/privacy · https://www.apple.com/legal/privacy/ |
 | Unity Ads and Unity LevelPlay mediation (Unity Technologies / ironSource) | Rewarded ads, ad mediation, frequency capping, fraud prevention, ad measurement | https://unity.com/legal/game-player-and-app-user-privacy-policy |
-| Ad networks connected through LevelPlay mediation (the list may change; currently: [LIST NETWORKS ENABLED IN LEVELPLAY, or "Unity Ads only"]) | Rewarded ads | See each network's privacy policy |
+| Ad networks connected through LevelPlay mediation (the list may change; currently: Unity Ads and ironSource Ads, both operated by Unity) | Rewarded ads | See each network's privacy policy |
 | [OTHER SDK: e.g. AppsFlyer/Adjust, backend hosting, support desk] | [PURPOSE] | [LINK] |
 
 - **Advertising partners** acting as independent controllers, who may collect data via their SDKs as described in Section 4 and their own privacy policies.
