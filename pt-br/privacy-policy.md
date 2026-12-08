@@ -32,7 +32,7 @@ Se você não concordar com esta Política, não use os Serviços.
 - **Dados da conta (login com Google):** se você entrar com o Google, recebemos o identificador da sua conta Google, o e-mail e, se disponíveis, seu nome e foto de perfil. Não recebemos sua senha do Google.
 - **Pedidos de suporte:** o conteúdo das mensagens que você nos envia e seus dados de contato.
 - **Confirmação de idade:** sua resposta à pergunta de idade exibida antes do cadastro (não pedimos documentos).
-- **Modo convidado:** você pode jogar sem conta. No modo convidado não pedimos seu e-mail nem nome; o progresso fica salvo **somente no seu aparelho**. Se você desinstalar o Jogo, apagar os dados dele ou trocar de aparelho, o progresso de convidado não pode ser recuperado. Os dados do aparelho, de uso e de publicidade descritos na seção 2.2 continuam sendo coletados no modo convidado. Você pode criar uma conta depois para salvar o progresso [CONFIRMAR QUE O CONVIDADO PODE VINCULAR UMA CONTA].
+- **Modo convidado:** você pode jogar sem conta. No modo convidado não pedimos seu e-mail nem nome; o progresso fica salvo **somente no seu aparelho**. Se você desinstalar o Jogo, apagar os dados dele ou trocar de aparelho, o progresso de convidado não pode ser recuperado. Os dados do aparelho, de uso e de publicidade descritos na seção 2.2 continuam sendo coletados no modo convidado. Depois, você pode vincular um e-mail ou uma conta Google ao seu perfil de convidado, e o progresso será transferido para essa conta.
 
 ### 2.2 Dados coletados automaticamente
 - **Dados do jogo:** progresso, escolhas na história, salvamentos, configurações, saldo de moeda virtual, itens e conquistas.

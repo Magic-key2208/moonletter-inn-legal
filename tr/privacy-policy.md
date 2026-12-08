@@ -32,7 +32,7 @@ Bu Politikayı kabul etmiyorsanız lütfen Hizmetleri kullanmayın.
 - **Hesap verileri (Google ile giriş):** Google ile giriş yaparsanız Google hesap kimliğinizi, e-posta adresinizi ve varsa adınızı ve profil fotoğrafınızı alırız. Google şifrenizi almayız.
 - **Destek talepleri:** bize gönderdiğiniz mesajların içeriği ve iletişim bilgileriniz.
 - **Yaş beyanı:** kayıttan önce gösterilen yaş sorusuna verdiğiniz yanıt (kimlik belgesi istemeyiz).
-- **Misafir modu:** hesap oluşturmadan oynayabilirsiniz. Misafir modunda e-posta veya adınızı istemeyiz; ilerlemeniz **yalnızca cihazınızda** saklanır. Oyunu kaldırırsanız, verilerini silerseniz veya cihaz değiştirirseniz misafir ilerlemesi geri yüklenemez. 2.2. bölümde açıklanan cihaz, kullanım ve reklam verileri misafir modunda da toplanır. İlerlemenizi korumak için daha sonra hesap oluşturabilirsiniz [MİSAFİRİN HESAP BAĞLAYABİLDİĞİNİ KONTROL EDİN].
+- **Misafir modu:** hesap oluşturmadan oynayabilirsiniz. Misafir modunda e-posta veya adınızı istemeyiz; ilerlemeniz **yalnızca cihazınızda** saklanır. Oyunu kaldırırsanız, verilerini silerseniz veya cihaz değiştirirseniz misafir ilerlemesi geri yüklenemez. 2.2. bölümde açıklanan cihaz, kullanım ve reklam verileri misafir modunda da toplanır. Daha sonra misafir profilinize bir e-posta veya Google hesabı bağlayabilirsiniz; ilerlemeniz bu hesaba aktarılır.
 
 ### 2.2 Otomatik olarak toplanan veriler
 - **Oyun verileri:** ilerleme, hikâyedeki seçimler, kayıtlar, ayarlar, oyun içi para bakiyesi, eşyalar ve başarımlar.
