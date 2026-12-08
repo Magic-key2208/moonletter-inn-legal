@@ -62,7 +62,7 @@ Não tomamos decisões exclusivamente automatizadas que produzam efeitos jurídi
 
 ## 4. Publicidade
 
-O Jogo exibe **apenas anúncios em vídeo premiados, e somente quando você escolhe assisti-los** em troca de uma recompensa no jogo.
+O Jogo exibe **apenas anúncios em vídeo premiados, e somente quando você escolhe assisti-los** em troca de uma recompensa no jogo. Os anúncios são fornecidos pela Unity Ads por meio da plataforma de mediação Unity LevelPlay, que pode escolher um anúncio de outras redes conectadas. Quando um anúncio é solicitado ou exibido, esses parceiros recebem informações do aparelho, como endereço IP, modelo, versão do sistema, idioma, localização aproximada com base no IP, dados de interação com o anúncio e, somente quando permitido, o identificador de publicidade.
 
 - No Espaço Econômico Europeu (incluindo Portugal), no Reino Unido e na Suíça, pedimos seu consentimento em uma tela de gestão de consentimento (Google UMP ou outra CMP certificada pelo IAB TCF) antes de usar seus dados para anúncios personalizados. Sem consentimento, você ainda pode ver anúncios não personalizados.
 - **No Brasil**, em conformidade com o Estatuto Digital da Criança e do Adolescente (Lei nº 15.211/2025), usuários com menos de 18 anos e usuários cuja idade não sabemos **nunca** recebem anúncios personalizados.
@@ -80,7 +80,8 @@ O Jogo exibe **apenas anúncios em vídeo premiados, e somente quando você esco
 |---|---|---|
 | Google Firebase (Authentication, Firestore/Database, Analytics, Crashlytics, Cloud Messaging) [REMOVER OS NÃO USADOS] | Login, armazenamento, análise, relatórios de falhas, notificações push | https://firebase.google.com/support/privacy |
 | Google Play Billing / Apple App Store | Pagamentos e reembolsos | https://policies.google.com/privacy · https://www.apple.com/legal/privacy/ |
-| [REDE DE ANÚNCIOS, ex.: Google AdMob ou Unity Ads] | Anúncios premiados, medição | [LINK] |
+| Unity Ads e mediação Unity LevelPlay (Unity Technologies / ironSource) | Anúncios premiados, mediação, limite de frequência, prevenção de fraude, medição | https://unity.com/legal/game-player-and-app-user-privacy-policy |
+| Redes de anúncios conectadas pela mediação LevelPlay (a lista pode mudar; atualmente: [LISTA DE REDES ATIVAS NO LEVELPLAY, ou “somente Unity Ads”]) | Anúncios premiados | Ver a política de cada rede |
 | [OUTROS SDKs, se houver] | [FINALIDADE] | [LINK] |
 
 - **Parceiros de publicidade** que atuam como controladores independentes e podem coletar dados por meio de seus SDKs, conforme a seção 4 e suas próprias políticas.

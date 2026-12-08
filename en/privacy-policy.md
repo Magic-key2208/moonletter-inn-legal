@@ -61,7 +61,7 @@ We do not use automated decision-making that produces legal or similarly signifi
 
 ## 4. Advertising
 
-The Game shows **rewarded video ads only when you choose to watch them** in exchange for an in-game reward.
+The Game shows **rewarded video ads only when you choose to watch them** in exchange for an in-game reward. Ads are served by Unity Ads through the Unity LevelPlay mediation platform, which may select an ad from other connected ad networks. When an ad is requested or shown, these partners receive device information such as IP address, device model, OS version, language, approximate location derived from IP, ad interaction data and, only where permitted, the advertising ID.
 
 - In the EEA, UK and Switzerland we ask for your consent through a consent management screen (Google UMP or another IAB TCF-certified CMP) before using your data for personalised ads. If you do not consent, you may still see non-personalised ads.
 - On iOS, the advertising identifier (IDFA) is used only if you allow tracking in the App Tracking Transparency prompt.
@@ -78,8 +78,8 @@ We do **not sell** your personal data for money. We share data only with:
 |---|---|---|
 | Google Firebase (Authentication, Firestore/Database, Analytics, Crashlytics, Cloud Messaging) [REMOVE THOSE NOT USED] | Sign-in, data storage, analytics, crash reports, push notifications | https://firebase.google.com/support/privacy |
 | Google Play Billing / Apple App Store | Payments and refunds | https://policies.google.com/privacy · https://www.apple.com/legal/privacy/ |
-| [AD NETWORK, e.g. Google AdMob] | Rewarded ads, ad measurement | [LINK] |
-| [MEDIATION PARTNERS, if any] | Rewarded ads | [LINK] |
+| Unity Ads and Unity LevelPlay mediation (Unity Technologies / ironSource) | Rewarded ads, ad mediation, frequency capping, fraud prevention, ad measurement | https://unity.com/legal/game-player-and-app-user-privacy-policy |
+| Ad networks connected through LevelPlay mediation (the list may change; currently: [LIST NETWORKS ENABLED IN LEVELPLAY, or "Unity Ads only"]) | Rewarded ads | See each network's privacy policy |
 | [OTHER SDK: e.g. AppsFlyer/Adjust, backend hosting, support desk] | [PURPOSE] | [LINK] |
 
 - **Advertising partners** acting as independent controllers, who may collect data via their SDKs as described in Section 4 and their own privacy policies.

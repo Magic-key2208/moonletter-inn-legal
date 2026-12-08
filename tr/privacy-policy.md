@@ -62,7 +62,7 @@ Sizin hakkınızda hukuki veya benzeri önemli sonuç doğuran otomatik karar al
 
 ## 4. Reklamlar
 
-Oyun **yalnızca, sizin izlemeyi seçtiğiniz** ödüllü video reklamları oyun içi ödül karşılığında gösterir.
+Oyun **yalnızca, sizin izlemeyi seçtiğiniz** ödüllü video reklamları oyun içi ödül karşılığında gösterir. Reklamlar, bağlı diğer reklam ağlarından da reklam seçebilen Unity LevelPlay aracılık platformu üzerinden Unity Ads tarafından sunulur. Bir reklam istendiğinde veya gösterildiğinde bu ortaklar IP adresi, cihaz modeli, işletim sistemi sürümü, dil, IP’ye dayalı yaklaşık konum, reklam etkileşim verileri ve yalnızca izin verilen durumlarda reklam kimliği gibi cihaz bilgilerini alır.
 
 - AEA, Birleşik Krallık ve İsviçre’de kişiselleştirilmiş reklam için verilerinizi kullanmadan önce bir onay yönetim ekranı (Google UMP veya IAB TCF sertifikalı başka bir CMP) aracılığıyla rızanızı isteriz. Rıza vermezseniz kişiselleştirilmemiş reklamlar görebilirsiniz.
 - iOS’ta reklam kimliği (IDFA) yalnızca App Tracking Transparency isteminde izlemeye izin verirseniz kullanılır.
@@ -79,7 +79,8 @@ Kişisel verilerinizi para karşılığında **satmayız**. Verileri yalnızca �
 |---|---|---|
 | Google Firebase (Authentication, Firestore/Database, Analytics, Crashlytics, Cloud Messaging) [KULLANILMAYANLARI KALDIRIN] | Giriş, veri depolama, analitik, çökme raporları, anlık bildirimler | https://firebase.google.com/support/privacy |
 | Google Play Billing / Apple App Store | Ödemeler ve iadeler | https://policies.google.com/privacy · https://www.apple.com/legal/privacy/ |
-| [REKLAM AĞI, ör. Google AdMob veya Unity Ads] | Ödüllü reklamlar, reklam ölçümü | [BAĞLANTI] |
+| Unity Ads ve Unity LevelPlay aracılık platformu (Unity Technologies / ironSource) | Ödüllü reklamlar, reklam aracılığı, gösterim sıklığı sınırlama, dolandırıcılığın önlenmesi, reklam ölçümü | https://unity.com/legal/game-player-and-app-user-privacy-policy |
+| LevelPlay aracılığıyla bağlanan reklam ağları (liste değişebilir; şu an: [LEVELPLAY’DE ETKİN AĞLARIN LİSTESİ veya «yalnızca Unity Ads»]) | Ödüllü reklamlar | Her ağın kendi gizlilik politikası |
 | [DİĞER SDK’LAR, varsa] | [AMAÇ] | [BAĞLANTI] |
 
 - 4. bölümde ve kendi gizlilik politikalarında açıklandığı şekilde SDK’ları aracılığıyla veri toplayabilen, bağımsız veri sorumlusu olarak hareket eden **reklam ortakları**.
