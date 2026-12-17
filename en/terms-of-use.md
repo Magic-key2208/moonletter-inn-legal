@@ -6,7 +6,7 @@ lang: en
 # Terms of Use — Moonletter Inn
 
 **Effective date:** December 8, 2026
-**Last updated:** December 8, 2026
+**Last updated:** December 17, 2026
 
 > Other languages: [Русский](../ru/terms-of-use.md) · [Türkçe](../tr/terms-of-use.md) · [Português (Brasil)](../pt-br/terms-of-use.md)
 
@@ -20,11 +20,11 @@ These Terms of Use ("Terms") are an agreement between you and **Viktoriia Kinzia
 
 ## 2. Your account
 
-2.1. You can create an account with an email and password or sign in with Google [or Apple — add when available on iOS]. You must provide accurate information and keep your password confidential.
+2.1. You can play as a guest or create an account with an email or username and a password. Sign-in with Google and Apple is planned and will be added later. Sign-in and progress storage are provided by Unity Gaming Services (Unity Technologies). You must provide accurate information and keep your password confidential.
 2.2. You are responsible for all activity under your account. Tell us immediately at **v.kinzyabulatova22@gmail.com** if you suspect unauthorised access.
 2.3. One person, one account. Accounts are personal and may not be sold, transferred or shared.
-2.4. You may delete your account at any time in the Game (*Settings → Account → Delete account*) or as described on our [account deletion page](delete-account.md).
-2.5. **Guest mode.** You may play as a guest without creating an account. Guest progress, currency and purchases are stored only on your device and are **not** backed up: they will be lost if you uninstall the Game, clear its data, lose or change your device, and we cannot restore them. To keep your progress across devices, link an email or Google account to your guest profile in the Game; your progress will be transferred to that account.
+2.4. You may delete your account at any time in the Game (*Profile → Delete account*) or as described on our [account deletion page](delete-account.md).
+2.5. **Guest mode.** You may play as a guest without entering sign-in details. Your guest progress is saved on Unity's servers under an anonymous player ID, but the key to that guest profile is kept only on your device: if you uninstall the Game, clear its data, lose or change your device before linking an email, username or (when available) Google/Apple account, the guest profile and its progress, currency and purchases cannot be recovered. To keep your progress across devices, link sign-in details to your guest profile in the Game; your progress will stay with that account.
 
 ## 3. Licence
 
@@ -34,7 +34,7 @@ These Terms of Use ("Terms") are an agreement between you and **Viktoriia Kinzia
 
 ## 4. Virtual currency and items
 
-4.1. The Game may offer virtual currency (for example, [NAME OF CURRENCY — e.g. "moonstones"]) and virtual items ("Virtual Content"), obtainable through gameplay, rewarded ads or purchase.
+4.1. The Game may offer virtual currency (Tokens, Hearts and Keys) and virtual items ("Virtual Content"), obtainable through gameplay, rewarded ads or purchase.
 4.2. Virtual Content is licensed, not sold. It has **no real-world monetary value**, cannot be exchanged for real money, goods or services outside the Game, and cannot be transferred between accounts or sold.
 4.3. Purchases are made through Google Play or the Apple App Store and are subject to their terms and refund policies. Prices are shown in the store before you buy and may include taxes.
 4.4. **Right of withdrawal (EEA/UK consumers):** by confirming a purchase you request immediate delivery of the digital content and acknowledge that you lose your 14-day right of withdrawal once delivery begins.

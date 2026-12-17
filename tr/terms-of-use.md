@@ -6,7 +6,7 @@ lang: tr
 # Kullanım Koşulları — Moonletter Inn
 
 **Yürürlük tarihi:** 8 Aralık 2026
-**Son güncelleme:** 8 Aralık 2026
+**Son güncelleme:** 17 Aralık 2026
 
 > Diğer diller: [English](../en/terms-of-use.md) · [Русский](../ru/terms-of-use.md) · [Português (Brasil)](../pt-br/terms-of-use.md)
 
@@ -22,11 +22,11 @@ Bu Kullanım Koşulları («Koşullar»), **Moonletter Inn** mobil oyunu («Oyun
 
 ## 2. Hesabınız
 
-2.1. E-posta ve şifre ile veya Google ile giriş yaparak hesap oluşturabilirsiniz [iOS’ta kullanılabilir olduğunda Apple ile giriş ekleyin]. Doğru bilgi vermeli ve şifrenizi gizli tutmalısınız.
+2.1. Misafir olarak oynayabilir veya e-posta ya da kullanıcı adı ve şifre ile hesap oluşturabilirsiniz. Google ve Apple ile giriş planlanmaktadır ve daha sonra eklenecektir. Giriş ve ilerleme saklama hizmetleri Unity Gaming Services (Unity Technologies) tarafından sağlanır. Doğru bilgi vermeli ve şifrenizi gizli tutmalısınız.
 2.2. Hesabınızdaki tüm işlemlerden siz sorumlusunuz. Yetkisiz erişimden şüphelenirseniz hemen **v.kinzyabulatova22@gmail.com** adresine bildirin.
 2.3. Bir kişi, bir hesap. Hesaplar kişiseldir; satılamaz, devredilemez veya paylaşılamaz.
-2.4. Hesabınızı istediğiniz zaman Oyunda (*Ayarlar → Hesap → Hesabı sil*) veya [hesap silme sayfasında](delete-account.md) açıklandığı şekilde silebilirsiniz.
-2.5. **Misafir modu.** Hesap oluşturmadan misafir olarak oynayabilirsiniz. Misafirin ilerlemesi, oyun içi parası ve satın almaları yalnızca cihazda saklanır ve **yedeklenmez**: Oyunu kaldırırsanız, verilerini silerseniz, cihazınızı kaybeder veya değiştirirseniz kaybolur ve bunları geri yükleyemeyiz. İlerlemenizi cihazlar arasında korumak için Oyunda misafir profilinize bir e-posta veya Google hesabı bağlayın; ilerlemeniz bu hesaba aktarılır.
+2.4. Hesabınızı istediğiniz zaman Oyunda (*Profil → Hesabı sil*) veya [hesap silme sayfasında](delete-account.md) açıklandığı şekilde silebilirsiniz.
+2.5. **Misafir modu.** Giriş bilgisi girmeden misafir olarak oynayabilirsiniz. Misafir ilerlemeniz anonim bir oyuncu kimliği altında Unity sunucularına kaydedilir, ancak misafir profilinin anahtarı yalnızca cihazınızda tutulur: e-posta, kullanıcı adı veya (kullanılabilir olduğunda) Google/Apple hesabı bağlamadan önce Oyunu kaldırırsanız, verilerini silerseniz, cihazınızı kaybeder veya değiştirirseniz misafir profili ve ilerlemesi, parası ve satın almaları geri yüklenemez. İlerlemenizi cihazlar arasında korumak için Oyunda misafir profilinize giriş bilgileri bağlayın; ilerlemeniz bu hesapta kalır.
 
 ## 3. Lisans
 
@@ -36,7 +36,7 @@ Bu Kullanım Koşulları («Koşullar»), **Moonletter Inn** mobil oyunu («Oyun
 
 ## 4. Sanal para ve eşyalar
 
-4.1. Oyun; oyun içinde kazanılabilen, ödüllü reklamlarla elde edilebilen veya satın alınabilen sanal para (ör. [PARA BİRİMİNİN ADI]) ve sanal eşyalar («Sanal İçerik») sunabilir.
+4.1. Oyun; oyun içinde kazanılabilen, ödüllü reklamlarla elde edilebilen veya satın alınabilen sanal para (Jetonlar, Kalpler ve Anahtarlar) ve sanal eşyalar («Sanal İçerik») sunabilir.
 4.2. Sanal İçerik satılmaz, lisanslanır. **Gerçek dünyada parasal değeri yoktur**; Oyun dışında para, mal veya hizmetle değiştirilemez, hesaplar arasında aktarılamaz veya satılamaz.
 4.3. Satın almalar Google Play veya Apple App Store üzerinden yapılır ve bunların koşullarına ve iade politikalarına tabidir. Fiyat, satın almadan önce mağazada gösterilir ve vergileri içerebilir.
 4.4. **Cayma hakkı:** Mesafeli Sözleşmeler Yönetmeliği uyarınca, elektronik ortamda anında ifa edilen hizmetlerde ve tüketiciye anında teslim edilen gayri maddi mallarda cayma hakkı bulunmaz. Satın almayı onaylayarak dijital içeriğin hemen teslim edilmesini istediğinizi ve teslimatın başlamasıyla cayma hakkınızı kaybettiğinizi kabul edersiniz.

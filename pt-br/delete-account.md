@@ -10,16 +10,16 @@ lang: pt-BR
 Desenvolvedora: **Viktoriia Kinziabulatova** · App: **Moonletter Inn**
 
 ## Opção 1 — no Jogo
-1. Abra o Moonletter Inn e entre na sua conta.
-2. Vá em **Configurações → Conta → Excluir conta**.
-3. Confirme. A conta é excluída na hora e não pode ser recuperada.
+1. Abra o Moonletter Inn (com login na sua conta ou no aparelho em que você joga como convidado).
+2. Vá em **Perfil → Excluir conta**.
+3. Confirme. A conta ou o perfil de convidado, o ID de jogador da Unity e todos os dados na nuvem são excluídos na hora e não podem ser recuperados.
 
 ## Opção 2 — sem o Jogo
-Envie um e-mail para **v.kinzyabulatova22@gmail.com** **a partir do endereço vinculado à sua conta** (se entrou com o Google, o Gmail dessa conta Google) com o assunto **“Excluir minha conta”**. Confirmaremos e excluiremos sua conta em até **[30] dias**.
+Envie um e-mail para **v.kinzyabulatova22@gmail.com** **a partir do endereço vinculado à sua conta** com o assunto **“Excluir minha conta”**. Se você entra com nome de usuário, informe-o. **Perfis de convidado** não estão ligados a e-mail nem nome, por isso não conseguimos localizá-los a pedido: exclua o perfil de convidado no Jogo. Se você não tem mais o aparelho, ninguém consegue acessar esse perfil, e ele será excluído pela regra de perfis inativos (Política de Privacidade, seção 7). Confirmaremos e excluiremos sua conta em até **[30] dias**.
 
 ## O que é excluído
-- Sua conta (e-mail, hash da senha, vínculo com o Google)
-- Progresso, salvamentos e escolhas na história
+- Sua conta no Unity Authentication: e-mail ou nome de usuário, hash da senha, ID de jogador da Unity e login Google/Apple vinculado, se houver
+- Todos os dados de salvamento na nuvem nos servidores da Unity: progresso, cartas, álbuns, despensa, guarda-roupa, decoração, configurações e perfil no jogo
 - Moeda virtual, itens e conquistas (moeda paga não usada não é reembolsada, salvo quando a lei exigir)
 - Tokens de notificação push e identificadores de análise ligados à conta
 
@@ -28,6 +28,6 @@ Envie um e-mail para **v.kinzyabulatova22@gmail.com** **a partir do endereço vi
 - Dados em backups criptografados — por até **[30] dias adicionais**, depois são sobrescritos
 - Estatísticas agregadas ou anonimizadas que não identificam você
 
-Desinstalar o app **não** exclui sua conta. Compras feitas pelo Google Play ou pela App Store continuam no histórico da loja; reembolsos são feitos pela loja.
+Desinstalar o app **não** exclui sua conta nem os dados na nuvem nos servidores da Unity. Compras feitas pelo Google Play ou pela App Store continuam no histórico da loja; reembolsos são feitos pela loja.
 
 Dúvidas: **v.kinzyabulatova22@gmail.com** · [Política de Privacidade](privacy-policy.md)

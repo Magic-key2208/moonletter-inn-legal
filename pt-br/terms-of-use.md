@@ -6,7 +6,7 @@ lang: pt-BR
 # Termos de Uso — Moonletter Inn
 
 **Data de vigência:** 8 de dezembro de 2026
-**Última atualização:** 8 de dezembro de 2026
+**Última atualização:** 17 de dezembro de 2026
 
 > Outros idiomas: [English](../en/terms-of-use.md) · [Русский](../ru/terms-of-use.md) · [Türkçe](../tr/terms-of-use.md)
 
@@ -22,11 +22,11 @@ Estes Termos de Uso (“Termos”) são um contrato entre você e **Viktoriia Ki
 
 ## 2. Sua conta
 
-2.1. Você pode criar uma conta com e-mail e senha ou entrar com o Google [adicionar login com Apple quando disponível no iOS]. Forneça informações corretas e mantenha sua senha em sigilo.
+2.1. Você pode jogar como convidado ou criar uma conta com e-mail ou nome de usuário e senha. O login com Google e Apple está previsto e será adicionado depois. O login e o armazenamento do progresso são fornecidos pelo Unity Gaming Services (Unity Technologies). Forneça informações corretas e mantenha sua senha em sigilo.
 2.2. Você é responsável por toda a atividade na sua conta. Avise-nos imediatamente em **v.kinzyabulatova22@gmail.com** se suspeitar de acesso não autorizado.
 2.3. Uma pessoa, uma conta. A conta é pessoal e não pode ser vendida, transferida ou compartilhada.
-2.4. Você pode excluir sua conta a qualquer momento no Jogo (*Configurações → Conta → Excluir conta*) ou como descrito na [página de exclusão de conta](delete-account.md).
-2.5. **Modo convidado.** Você pode jogar como convidado, sem criar conta. O progresso, a moeda e as compras do convidado ficam salvos somente no aparelho e **não** têm cópia de segurança: serão perdidos se você desinstalar o Jogo, apagar os dados dele, perder ou trocar de aparelho, e não poderemos recuperá-los. Para manter o progresso entre aparelhos, vincule um e-mail ou uma conta Google ao seu perfil de convidado no Jogo; o progresso será transferido para essa conta.
+2.4. Você pode excluir sua conta a qualquer momento no Jogo (*Perfil → Excluir conta*) ou como descrito na [página de exclusão de conta](delete-account.md).
+2.5. **Modo convidado.** Você pode jogar como convidado, sem dados de login. Seu progresso de convidado é salvo nos servidores da Unity sob um ID de jogador anônimo, mas a chave desse perfil fica somente no seu aparelho: se você desinstalar o Jogo, apagar os dados dele, perder ou trocar de aparelho antes de vincular um e-mail, nome de usuário ou (quando disponível) conta Google/Apple, o perfil de convidado e seu progresso, moeda e compras não podem ser recuperados. Para manter o progresso entre aparelhos, vincule dados de login ao seu perfil de convidado no Jogo; o progresso ficará nessa conta.
 
 ## 3. Licença
 
@@ -36,7 +36,7 @@ Estes Termos de Uso (“Termos”) são um contrato entre você e **Viktoriia Ki
 
 ## 4. Moeda e itens virtuais
 
-4.1. O Jogo pode oferecer moeda virtual (por exemplo, [NOME DA MOEDA]) e itens virtuais (“Conteúdo Virtual”), obtidos jogando, assistindo a anúncios premiados ou comprando.
+4.1. O Jogo pode oferecer moeda virtual (Fichas, Corações e Chaves) e itens virtuais (“Conteúdo Virtual”), obtidos jogando, assistindo a anúncios premiados ou comprando.
 4.2. O Conteúdo Virtual é licenciado, não vendido. **Não tem valor monetário no mundo real**, não pode ser trocado por dinheiro, bens ou serviços fora do Jogo, nem transferido entre contas ou vendido.
 4.3. As compras são feitas pelo Google Play ou pela Apple App Store e seguem os termos e as políticas de reembolso dessas lojas. O preço é exibido na loja antes da compra e pode incluir impostos.
 4.4. **Direito de arrependimento:** no Brasil, seus direitos previstos no art. 49 do Código de Defesa do Consumidor ficam preservados na medida em que se apliquem a conteúdo digital já entregue. Para consumidores do EEE (incluindo Portugal) e do Reino Unido, ao confirmar a compra você pede a entrega imediata do conteúdo digital e reconhece que perde o direito de livre resolução de 14 dias quando a entrega começa.

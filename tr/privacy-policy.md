@@ -6,7 +6,7 @@ lang: tr
 # Gizlilik Politikası — Moonletter Inn
 
 **Yürürlük tarihi:** 8 Aralık 2026
-**Son güncelleme:** 8 Aralık 2026
+**Son güncelleme:** 17 Aralık 2026
 
 > Diğer diller: [English](../en/privacy-policy.md) · [Русский](../ru/privacy-policy.md) · [Português (Brasil)](../pt-br/privacy-policy.md)
 
@@ -28,17 +28,18 @@ Bu Politikayı kabul etmiyorsanız lütfen Hizmetleri kullanmayın.
 ## 2. Topladığımız veriler
 
 ### 2.1 Bize verdiğiniz veriler
-- **Hesap verileri (e-posta ile giriş):** e-posta adresi ve şifre. Şifreler yalnızca tek yönlü özet (hash) olarak saklanır; şifrenizi açık metin olarak asla görmeyiz.
-- **Hesap verileri (Google ile giriş):** Google ile giriş yaparsanız Google hesap kimliğinizi, e-posta adresinizi ve varsa adınızı ve profil fotoğrafınızı alırız. Google şifrenizi almayız.
+- **Hesap verileri (e-posta veya kullanıcı adı ile giriş):** e-posta adresiniz veya kullanıcı adınız ve şifreniz. Giriş hizmeti **Unity Authentication** (Unity Technologies) tarafından sağlanır; şifreler yalnızca özet (hash) olarak saklanır ve onları asla açık metin olarak görmeyiz. Misafirler dahil her oyuncuya bir **Unity oyuncu kimliği** verilir.
+- **Hesap verileri (Google veya Apple ile giriş — planlanıyor):** bu seçenek kullanılabilir olduğunda ve onu kullandığınızda Google veya Apple hesap kimliğinizi ve izin verirseniz e-posta adresinizi ve adınızı alırız. Google veya Apple şifrenizi asla almayız.
 - **Destek talepleri:** bize gönderdiğiniz mesajların içeriği ve iletişim bilgileriniz.
 - **Yaş beyanı:** kayıttan önce gösterilen yaş sorusuna verdiğiniz yanıt (kimlik belgesi istemeyiz).
-- **Misafir modu:** hesap oluşturmadan oynayabilirsiniz. Misafir modunda e-posta veya adınızı istemeyiz; ilerlemeniz **yalnızca cihazınızda** saklanır. Oyunu kaldırırsanız, verilerini silerseniz veya cihaz değiştirirseniz misafir ilerlemesi geri yüklenemez. 2.2. bölümde açıklanan cihaz, kullanım ve reklam verileri misafir modunda da toplanır. Daha sonra misafir profilinize bir e-posta veya Google hesabı bağlayabilirsiniz; ilerlemeniz bu hesaba aktarılır.
+- **Misafir modu:** e-posta, kullanıcı adı veya şifre girmeden oynayabilirsiniz. Oyun, Unity Authentication’da rastgele bir oyuncu kimliğiyle anonim bir profil oluşturur ve ilerlemeniz bu kimlik altında Unity sunucularına kaydedilir (aşağıdaki Bulut kaydına bakın). Bu anonim profilin anahtarı **yalnızca cihazınızda** tutulur: e-posta, kullanıcı adı veya (kullanılabilir olduğunda) Google/Apple hesabı bağlamadan önce Oyunu kaldırırsanız, verilerini silerseniz veya cihaz değiştirirseniz misafir profili geri yüklenemez ve ilerleme kaybolur. İlerlemenizi korumak için misafir profilinize istediğiniz zaman giriş bilgileri bağlayabilirsiniz. 2.2. bölümde açıklanan cihaz, kullanım ve reklam verileri misafir modunda da toplanır.
 
 ### 2.2 Otomatik olarak toplanan veriler
 - **Oyun verileri:** ilerleme, hikâyedeki seçimler, kayıtlar, ayarlar, oyun içi para bakiyesi, eşyalar ve başarımlar.
+- **Bulut kaydı verileri:** oyun ilerlemeniz **Unity Cloud Save** ile Unity Technologies sunucularında, oyuncu kimliğinize bağlı olarak saklanır. Buna oyun içi para bakiyeleri, mektuplar ve hikâye ilerlemesi, albümler, kiler, gardırop, mobilya ve dekor yerleşimi, ayarlar ve oyun içi profiliniz (ör. seçtiğiniz takma ad ve avatar) dahildir.
 - **Satın alma verileri:** ürün, fiyat, para birimi, tarih, sipariş/işlem numarası ve durum. **Ödemeler Google Play veya Apple App Store tarafından işlenir; kart veya banka bilgilerinizi almayız.**
 - **Cihaz ve teknik veriler:** cihaz modeli, işletim sistemi ve sürümü, dil, saat dilimi, uygulama sürümü, IP adresi (yaklaşık ülke/bölgeyi belirlemek için), çökme ve performans kayıtları.
-- **Tanımlayıcılar:** dahili kullanıcı kimliği, kurulum kimliği, Firebase/analitik örnek kimliği, anlık bildirim (push) jetonu ve izin verilen durumlarda reklam kimliği (Android’de Google Reklam Kimliği, iOS’ta IDFA — iOS’ta yalnızca App Tracking Transparency isteminde izleme izni verirseniz).
+- **Tanımlayıcılar:** Unity oyuncu kimliği, kurulum kimliği, analitik örnek kimliği, anlık bildirim (push) jetonu ve izin verilen durumlarda reklam kimliği (Android’de Google Reklam Kimliği, iOS’ta IDFA — iOS’ta yalnızca App Tracking Transparency isteminde izleme izni verirseniz).
 - **Kullanım ve analitik verileri:** oturumlar, görüntülenen ekranlar, başlanan ve tamamlanan bölümler, izlenen reklamlar ve benzeri oyun içi olaylar.
 - **Reklam verileri:** kendi isteğinizle izlediğiniz ödüllü reklamlara ilişkin bilgiler (gösterim, tamamlanma, verilen ödül); bizim ve reklam ortaklarımız tarafından toplanır.
 
@@ -78,7 +79,7 @@ Kişisel verilerinizi para karşılığında **satmayız**. Verileri yalnızca �
 
 | Sağlayıcı | Amaç | Gizlilik politikası |
 |---|---|---|
-| Google Firebase (Authentication, Firestore/Database, Analytics, Crashlytics, Cloud Messaging) [KULLANILMAYANLARI KALDIRIN] | Giriş, veri depolama, analitik, çökme raporları, anlık bildirimler | https://firebase.google.com/support/privacy |
+| Unity Technologies — Unity Gaming Services (Unity Authentication, Unity Cloud Save) | Giriş (misafir, e-posta/kullanıcı adı ve şifre, ileride Google/Apple), oyun ilerlemesinin sunucularda saklanması ve senkronizasyonu | https://unity.com/legal/game-player-and-app-user-privacy-policy |
 | Google Play Billing / Apple App Store | Ödemeler ve iadeler | https://policies.google.com/privacy · https://www.apple.com/legal/privacy/ |
 | Unity Ads ve Unity LevelPlay aracılık platformu (Unity Technologies / ironSource) | Ödüllü reklamlar, reklam aracılığı, gösterim sıklığı sınırlama, dolandırıcılığın önlenmesi, reklam ölçümü | https://unity.com/legal/game-player-and-app-user-privacy-policy |
 | LevelPlay aracılığıyla bağlanan reklam ağları (liste değişebilir; şu an: Unity Ads ve ironSource Ads, ikisi de Unity’ye aittir) | Ödüllü reklamlar | Her ağın kendi gizlilik politikası |
@@ -90,22 +91,23 @@ Kişisel verilerinizi para karşılığında **satmayız**. Verileri yalnızca �
 
 ## 6. Yurt dışına aktarım
 
-Hizmet sağlayıcılarımız verileri Türkiye dışında, örneğin Amerika Birleşik Devletleri’nde ve Avrupa Birliği’nde işleyebilir. Türkiye’den yurt dışına aktarımlar KVKK md. 9 uyarınca, Kişisel Verileri Koruma Kurumu’na bildirilen standart sözleşmelere veya gerektiğinde açık rızanıza dayanarak yapılır. AEA, Birleşik Krallık veya İsviçre’den aktarımlarda Standart Sözleşme Hükümlerine veya başka bir hukuka uygun mekanizmaya dayanırız. [HER PAZAR İÇİN HUKUKÇUYLA KONTROL EDİN]
+Hizmet sağlayıcılarımız verileri Türkiye dışında, örneğin Amerika Birleşik Devletleri’nde ve Avrupa Birliği’nde işleyebilir. Türkiye’den yurt dışına aktarımlar KVKK md. 9 uyarınca, Kişisel Verileri Koruma Kurumu’na bildirilen standart sözleşmelere veya gerektiğinde açık rızanıza dayanarak yapılır. AEA, Birleşik Krallık veya İsviçre’den aktarımlarda Standart Sözleşme Hükümlerine veya başka bir hukuka uygun mekanizmaya dayanırız. [HER PAZAR İÇİN HUKUKÇUYLA KONTROL EDİN] Unity Gaming Services, giriş ve bulut kaydı verilerini Unity Technologies ve alt işleyenlerinin (bulut barındırma sağlayıcıları) ABD, Avrupa Birliği veya başka ülkelerde bulunabilecek sunucularında saklar; Unity, veri işleme koşulları kapsamında veri işleyenimiz olarak hareket eder.
 
 ## 7. Saklama süreleri
 
-- **Hesap ve oyun verileri:** hesabınız var olduğu sürece. Hesabınızı sildikten sonra, aşağıdaki istisnalar dışında **[30] gün** içinde silinir veya anonim hâle getirilir.
+- **Hesap ve bulut kaydı verileri:** hesabınız (misafir profili dahil) var olduğu sürece. Hesabınızı sildiğinizde Unity oyuncu kimliğiniz ve tüm bulut kaydı verileri Unity sunucularından silinir; kalan kopyalar, aşağıdaki istisnalar dışında **[30] gün** içinde silinir veya anonim hâle getirilir.
 - **Satın alma kayıtları:** vergi ve muhasebe mevzuatının gerektirdiği süre boyunca (genellikle [5–10] yıl), hesap silindikten sonra da.
 - **Analitik veriler:** kimliği belirlenebilir biçimde en fazla [14] ay, ardından silinir veya toplulaştırılır.
 - **Çökme kayıtları:** en fazla [90] gün.
 - **Destek yazışmaları:** talep kapandıktan sonra en fazla [2] yıl.
 - **Yedekler:** silinen veriler şifreli yedeklerde en fazla [30] gün daha kalabilir.
+- **Etkin olmayan misafir profilleri:** **[24] ay** boyunca kullanılmayan ve giriş bilgisi bağlanmamış misafir profilleri bulut kaydı verileriyle birlikte silinebilir. [ONAYLAYIN VEYA KALDIRIN]
 
 ## 8. Hesabınızı silme
 
 Hesabınızı ve ilişkili verileri istediğiniz zaman silebilirsiniz:
 
-1. **Oyunda:** *Ayarlar → Hesap → Hesabı sil*.
+1. **Oyunda:** *Profil → Hesabı sil* (misafir profilleri için de kullanılabilir). Unity oyuncu kimliğiniz ve tüm bulut kaydı verileri silinir.
 2. **Oyun yüklü değilse:** [hesap silme sayfasındaki](delete-account.md) talimatları izleyin veya hesabınıza bağlı adresten **v.kinzyabulatova22@gmail.com** adresine e-posta gönderin.
 
 Hesabın silinmesi ilerlemenizi, oyun içi paranızı ve satın aldığınız eşyaları kalıcı olarak kaldırır; bu işlem geri alınamaz ve kullanılmamış para birimi, kanunun zorunlu kıldığı durumlar dışında iade edilmez. Uygulamayı kaldırmak hesabınızı **silmez**.

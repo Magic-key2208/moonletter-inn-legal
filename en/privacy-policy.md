@@ -6,7 +6,7 @@ lang: en
 # Privacy Policy — Moonletter Inn
 
 **Effective date:** December 8, 2026
-**Last updated:** December 8, 2026
+**Last updated:** December 17, 2026
 
 > Other languages: [Русский](../ru/privacy-policy.md) · [Türkçe](../tr/privacy-policy.md) · [Português (Brasil)](../pt-br/privacy-policy.md)
 
@@ -27,17 +27,18 @@ If you do not agree with this Policy, please do not use the Services.
 ## 2. Data we collect
 
 ### 2.1 Data you give us
-- **Account data (email sign-in):** email address and password. We store passwords only in hashed form; we never see your password in plain text.
-- **Account data (Google sign-in):** if you sign in with Google, we receive your Google account identifier, email address and, if available, your name and profile picture. We do not receive your Google password.
+- **Account data (sign-in with email or username):** your email address or username and password. Sign-in is provided by **Unity Authentication** (Unity Technologies); passwords are stored only in hashed form and we never see them in plain text. Each player, including a guest, receives a **Unity player ID**.
+- **Account data (Google or Apple sign-in — planned):** when this option becomes available and you use it, we will receive your Google or Apple account identifier and, if you allow it, your email address and name. We never receive your Google or Apple password.
 - **Support requests:** the content of messages you send us and your contact details.
 - **Age confirmation:** your answer to the age check shown before sign-up (we do not ask for a document).
-- **Guest mode:** you can play without an account. In guest mode we do not ask for your email or name; your progress is stored **only on your device**. If you uninstall the Game, clear its data or change your device, guest progress cannot be restored. Device, usage and advertising data described in Section 2.2 are still collected in guest mode. You can later link an email or Google account to your guest profile, and your progress will be transferred to that account.
+- **Guest mode:** you can play without entering an email, username or password. The Game then creates an anonymous profile in Unity Authentication with a random player ID, and your progress is saved on Unity's servers under that ID (see Cloud save below). The key to this anonymous profile is kept **only on your device**: if you uninstall the Game, clear its data or change your device before linking an email, username or (when available) Google/Apple account, the guest profile cannot be recovered and its progress will be lost. You can link sign-in details to your guest profile at any time to keep your progress. Device, usage and advertising data described in Section 2.2 are collected in guest mode too.
 
 ### 2.2 Data collected automatically
 - **Game data:** in-game progress, story choices, saves, settings, in-game currency balance, items and achievements.
+- **Cloud save data:** your game progress is stored on servers of Unity Technologies using **Unity Cloud Save**, linked to your player ID. This includes in-game currency balances, letters and story progress, albums, pantry, wardrobe, room/inn decoration layout, settings and your in-game profile (for example, the nickname and avatar you choose).
 - **Purchase data:** product purchased, price, currency, date, order/transaction ID and purchase status. **Payments are processed by Google Play or the Apple App Store; we do not receive your card or bank details.**
 - **Device and technical data:** device model, operating system and version, language, time zone, app version, IP address (used to derive approximate country/region), crash and performance logs.
-- **Identifiers:** internal user ID, installation ID, Firebase/analytics instance ID, push notification token and, where permitted, the mobile advertising ID (Google Advertising ID on Android, IDFA on iOS — on iOS only if you allow tracking via App Tracking Transparency).
+- **Identifiers:** Unity player ID, installation ID, analytics instance ID, push notification token and, where permitted, the mobile advertising ID (Google Advertising ID on Android, IDFA on iOS — on iOS only if you allow tracking via App Tracking Transparency).
 - **Usage and analytics data:** sessions, screens viewed, chapters started and completed, ads viewed, and similar in-game events.
 - **Advertising data:** information about rewarded ads you choose to watch (ad impression, completion, reward granted), collected by us and our advertising partners.
 
@@ -77,7 +78,7 @@ We do **not sell** your personal data for money. We share data only with:
 
 | Provider | Purpose | Privacy policy |
 |---|---|---|
-| Google Firebase (Authentication, Firestore/Database, Analytics, Crashlytics, Cloud Messaging) [REMOVE THOSE NOT USED] | Sign-in, data storage, analytics, crash reports, push notifications | https://firebase.google.com/support/privacy |
+| Unity Technologies — Unity Gaming Services (Unity Authentication, Unity Cloud Save) | Sign-in (guest, email/username and password, later Google/Apple), storing and syncing your game progress on servers | https://unity.com/legal/game-player-and-app-user-privacy-policy |
 | Google Play Billing / Apple App Store | Payments and refunds | https://policies.google.com/privacy · https://www.apple.com/legal/privacy/ |
 | Unity Ads and Unity LevelPlay mediation (Unity Technologies / ironSource) | Rewarded ads, ad mediation, frequency capping, fraud prevention, ad measurement | https://unity.com/legal/game-player-and-app-user-privacy-policy |
 | Ad networks connected through LevelPlay mediation (the list may change; currently: Unity Ads and ironSource Ads, both operated by Unity) | Rewarded ads | See each network's privacy policy |
@@ -89,23 +90,23 @@ We do **not sell** your personal data for money. We share data only with:
 
 ## 6. International transfers
 
-Our providers may process data outside your country, including in the United States. Where data from the EEA, UK or Switzerland is transferred to a country without an adequacy decision, we rely on Standard Contractual Clauses or another lawful transfer mechanism. Where local law (for example in Russia, China, Vietnam, Indonesia, Türkiye or Korea) imposes specific conditions on cross-border transfers, we take the steps that law requires, including obtaining your consent where necessary. [CHECK WITH LAWYER FOR EACH LAUNCH MARKET]
+Our providers may process data outside your country, including in the United States. Where data from the EEA, UK or Switzerland is transferred to a country without an adequacy decision, we rely on Standard Contractual Clauses or another lawful transfer mechanism. Where local law (for example in Russia, China, Vietnam, Indonesia, Türkiye or Korea) imposes specific conditions on cross-border transfers, we take the steps that law requires, including obtaining your consent where necessary. [CHECK WITH LAWYER FOR EACH LAUNCH MARKET] Unity Gaming Services store sign-in and cloud save data on servers operated by Unity Technologies and its sub-processors (cloud hosting providers), which may be located in the United States, the European Union or other countries; Unity acts as our processor under its data processing terms.
 
 ## 7. How long we keep data
 
-- **Account and game data:** while your account exists. After you delete your account, we delete or anonymise it within **[30] days**, except as stated below.
+- **Account and cloud save data:** while your account (including a guest profile) exists. After you delete your account, the Unity player ID and all its cloud save data are deleted from Unity's servers, and any remaining copies are deleted or anonymised within **[30] days**, except as stated below.
 - **Purchase records:** for as long as required by tax and accounting law (usually [5–10] years), even after account deletion.
 - **Analytics data:** up to [14] months in identifiable form, then deleted or aggregated.
 - **Crash logs:** up to [90] days.
 - **Support messages:** up to [2] years after the request is closed.
 - **Backups:** deleted data may remain in encrypted backups for up to [30] additional days.
-- **Guest progress:** stored only on your device; we do not keep a copy. Identifiers and analytics linked to a guest installation follow the analytics and crash-log periods above.
+- **Inactive guest profiles:** guest profiles that have not been used for **[24] months** and have no linked sign-in details may be deleted together with their cloud save data. [CONFIRM OR REMOVE]
 
 ## 8. Deleting your account
 
 You can delete your account and associated data at any time:
 
-1. **In the Game:** *Settings → Account → Delete account*.
+1. **In the Game:** *Profile → Delete account* (also available for guest profiles). This deletes your Unity player ID and all cloud save data.
 2. **Without the Game installed:** follow the instructions on our [account deletion page](delete-account.md) or email **v.kinzyabulatova22@gmail.com** from the address linked to your account.
 
 Deleting your account permanently removes your progress, in-game currency and purchased items; this cannot be undone and unused currency is not refunded except where required by law. Uninstalling the app does **not** delete your account.
