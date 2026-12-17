@@ -101,7 +101,7 @@ Hizmet sağlayıcılarımız verileri Türkiye dışında, örneğin Amerika Bir
 - **Çökme kayıtları:** en fazla [90] gün.
 - **Destek yazışmaları:** talep kapandıktan sonra en fazla [2] yıl.
 - **Yedekler:** silinen veriler şifreli yedeklerde en fazla [30] gün daha kalabilir.
-- **Etkin olmayan misafir profilleri:** **[24] ay** boyunca kullanılmayan ve giriş bilgisi bağlanmamış misafir profilleri bulut kaydı verileriyle birlikte silinebilir. [ONAYLAYIN VEYA KALDIRIN]
+- **Etkin olmayan misafir profilleri:** **24 ay** boyunca kullanılmayan ve giriş bilgisi bağlanmamış misafir profilleri bulut kaydı verileriyle birlikte silinir.
 
 ## 8. Hesabınızı silme
 

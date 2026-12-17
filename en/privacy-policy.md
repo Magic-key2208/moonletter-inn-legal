@@ -100,7 +100,7 @@ Our providers may process data outside your country, including in the United Sta
 - **Crash logs:** up to [90] days.
 - **Support messages:** up to [2] years after the request is closed.
 - **Backups:** deleted data may remain in encrypted backups for up to [30] additional days.
-- **Inactive guest profiles:** guest profiles that have not been used for **[24] months** and have no linked sign-in details may be deleted together with their cloud save data. [CONFIRM OR REMOVE]
+- **Inactive guest profiles:** guest profiles that have not been used for **24 months** and have no linked sign-in details are deleted together with their cloud save data.
 
 ## 8. Deleting your account
 

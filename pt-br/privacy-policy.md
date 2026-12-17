@@ -102,7 +102,7 @@ Nossos prestadores podem tratar dados fora do seu país, incluindo nos Estados U
 - **Registros de falhas:** até [90] dias.
 - **Mensagens de suporte:** até [2] anos após o encerramento do pedido.
 - **Backups:** dados apagados podem permanecer em backups criptografados por até [30] dias adicionais.
-- **Perfis de convidado inativos:** perfis de convidado sem uso por **[24] meses** e sem dados de login vinculados podem ser apagados junto com seus dados na nuvem. [CONFIRMAR OU REMOVER]
+- **Perfis de convidado inativos:** perfis de convidado sem uso por **24 meses** e sem dados de login vinculados são apagados junto com seus dados na nuvem.
 
 ## 8. Como excluir sua conta
 
