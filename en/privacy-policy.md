@@ -36,7 +36,7 @@ If you do not agree with this Policy, please do not use the Services.
 - **Cloud save data:** your game progress is stored on servers of Unity Technologies using **Unity Cloud Save**, linked to your player ID. This includes in-game currency balances, letters and story progress, albums, pantry, wardrobe, room/inn decoration layout, settings and your in-game profile (for example, the nickname and avatar you choose).
 - **Purchase data:** product purchased, price, currency, date, order/transaction ID and purchase status. **Payments are processed by Google Play or the Apple App Store; we do not receive your card or bank details.**
 - **Device and technical data:** device model, operating system and version, language, time zone, app version, IP address (used to derive approximate country/region), crash and performance logs.
-- **Identifiers:** Unity player ID, installation ID, analytics instance ID, push notification token and, where permitted, the mobile advertising ID (Google Advertising ID on Android, IDFA on iOS — on iOS only if you allow tracking via App Tracking Transparency).
+- **Identifiers:** Unity player ID, installation ID, analytics instance ID and, where permitted, the mobile advertising ID (Google Advertising ID on Android, IDFA on iOS — on iOS only if you allow tracking via App Tracking Transparency).
 - **Usage and analytics data:** sessions, screens viewed, chapters started and completed, ads viewed, and similar in-game events.
 - **Advertising data:** information about rewarded ads you choose to watch (ad impression, completion, reward granted), collected by us and our advertising partners.
 
@@ -52,7 +52,6 @@ We do **not** knowingly collect precise geolocation, contacts, photos, or specia
 | Show rewarded ads and grant rewards | Advertising data, identifiers, device data | Contract (granting the reward); consent for personalised ads where required (Art. 6(1)(a)) |
 | Personalised advertising and ad measurement | Advertising ID, device data, usage data | Consent (Art. 6(1)(a)) where required by law; you can withdraw it at any time |
 | Analytics, game balancing, fixing bugs and crashes | Usage, device and crash data | Legitimate interests (improving the Game); consent where required by local law |
-| Push notifications (story updates, events, rewards) | Push token, settings | Consent (system permission); you can turn notifications off at any time |
 | Customer support | Support requests, account data | Contract; legitimate interests |
 | Security, abuse prevention, enforcing our Terms | Account, device, usage data | Legitimate interests; legal obligation |
 | Compliance with law and responding to lawful requests | As needed | Legal obligation |
@@ -80,7 +79,6 @@ We do **not sell** your personal data for money. We share data only with:
 | Google Play Billing / Apple App Store (via Unity In-App Purchasing) | Payments and refunds | https://policies.google.com/privacy · https://www.apple.com/legal/privacy/ |
 | Unity Ads and Unity LevelPlay mediation (Unity Technologies / ironSource) | Rewarded ads, ad mediation, frequency capping, fraud prevention, ad measurement | https://unity.com/legal/game-player-and-app-user-privacy-policy |
 | Ad networks connected through LevelPlay mediation (the list may change; currently: Unity Ads and ironSource Ads, both operated by Unity) | Rewarded ads | See each network's privacy policy |
-| Google Firebase Cloud Messaging / Apple Push Notification service | Delivering push notifications | https://firebase.google.com/support/privacy · https://www.apple.com/legal/privacy/ |
 
 - **Advertising partners** acting as independent controllers, who may collect data via their SDKs as described in Section 4 and their own privacy policies.
 - **Authorities**, when required by law or to protect rights, safety and property.

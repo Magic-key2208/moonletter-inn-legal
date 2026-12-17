@@ -38,7 +38,7 @@ Bu Politikayı kabul etmiyorsanız lütfen Hizmetleri kullanmayın.
 - **Bulut kaydı verileri:** oyun ilerlemeniz **Unity Cloud Save** ile Unity Technologies sunucularında, oyuncu kimliğinize bağlı olarak saklanır. Buna oyun içi para bakiyeleri, mektuplar ve hikâye ilerlemesi, albümler, kiler, gardırop, mobilya ve dekor yerleşimi, ayarlar ve oyun içi profiliniz (ör. seçtiğiniz takma ad ve avatar) dahildir.
 - **Satın alma verileri:** ürün, fiyat, para birimi, tarih, sipariş/işlem numarası ve durum. **Ödemeler Google Play veya Apple App Store tarafından işlenir; kart veya banka bilgilerinizi almayız.**
 - **Cihaz ve teknik veriler:** cihaz modeli, işletim sistemi ve sürümü, dil, saat dilimi, uygulama sürümü, IP adresi (yaklaşık ülke/bölgeyi belirlemek için), çökme ve performans kayıtları.
-- **Tanımlayıcılar:** Unity oyuncu kimliği, kurulum kimliği, analitik örnek kimliği, anlık bildirim (push) jetonu ve izin verilen durumlarda reklam kimliği (Android’de Google Reklam Kimliği, iOS’ta IDFA — iOS’ta yalnızca App Tracking Transparency isteminde izleme izni verirseniz).
+- **Tanımlayıcılar:** Unity oyuncu kimliği, kurulum kimliği, analitik örnek kimliği ve izin verilen durumlarda reklam kimliği (Android’de Google Reklam Kimliği, iOS’ta IDFA — iOS’ta yalnızca App Tracking Transparency isteminde izleme izni verirseniz).
 - **Kullanım ve analitik verileri:** oturumlar, görüntülenen ekranlar, başlanan ve tamamlanan bölümler, izlenen reklamlar ve benzeri oyun içi olaylar.
 - **Reklam verileri:** kendi isteğinizle izlediğiniz ödüllü reklamlara ilişkin bilgiler (gösterim, tamamlanma, verilen ödül); bizim ve reklam ortaklarımız tarafından toplanır.
 
@@ -54,7 +54,6 @@ Kesin konum, rehber, fotoğraflar veya özel nitelikli kişisel verileri bilerek
 | Ödüllü reklam gösterimi ve ödül verilmesi | Reklam verileri, tanımlayıcılar, cihaz verileri | Sözleşmenin ifası (ödül); kişiselleştirilmiş reklam için gerektiğinde açık rıza |
 | Kişiselleştirilmiş reklam ve reklam ölçümü | Reklam kimliği, cihaz ve kullanım verileri | Kanunun gerektirdiği yerlerde açık rıza (KVKK 5/1; GDPR 6(1)(a)); rızanızı istediğiniz zaman geri alabilirsiniz |
 | Analitik, oyun dengesi, hata ve çökme düzeltme | Kullanım, cihaz ve çökme verileri | Meşru menfaat (Oyunu geliştirmek); yerel mevzuat gerektiriyorsa açık rıza |
-| Anlık bildirimler (yeni bölümler, etkinlikler, ödüller) | Push jetonu, ayarlar | Rıza (sistem izni); bildirimleri istediğiniz zaman kapatabilirsiniz |
 | Müşteri desteği | Destek talepleri, hesap verileri | Sözleşmenin ifası; meşru menfaat |
 | Güvenlik, kötüye kullanımın önlenmesi, Koşulların uygulanması | Hesap, cihaz, kullanım verileri | Meşru menfaat; hukuki yükümlülük |
 | Mevzuata uyum ve yetkili makamların taleplerine yanıt | Gerektiği kadar | Hukuki yükümlülük |
@@ -82,7 +81,6 @@ Kişisel verilerinizi para karşılığında **satmayız**. Verileri yalnızca �
 | Google Play Billing / Apple App Store (via Unity In-App Purchasing) | Ödemeler ve iadeler | https://policies.google.com/privacy · https://www.apple.com/legal/privacy/ |
 | Unity Ads ve Unity LevelPlay aracılık platformu (Unity Technologies / ironSource) | Ödüllü reklamlar, reklam aracılığı, gösterim sıklığı sınırlama, dolandırıcılığın önlenmesi, reklam ölçümü | https://unity.com/legal/game-player-and-app-user-privacy-policy |
 | LevelPlay aracılığıyla bağlanan reklam ağları (liste değişebilir; şu an: Unity Ads ve ironSource Ads, ikisi de Unity’ye aittir) | Ödüllü reklamlar | Her ağın kendi gizlilik politikası |
-| Google Firebase Cloud Messaging / Apple Push Notification service | Anlık bildirimlerin iletilmesi | https://firebase.google.com/support/privacy · https://www.apple.com/legal/privacy/ |
 
 - 4. bölümde ve kendi gizlilik politikalarında açıklandığı şekilde SDK’ları aracılığıyla veri toplayabilen, bağımsız veri sorumlusu olarak hareket eden **reklam ortakları**.
 - Kanunen zorunlu olduğunda veya hakları, güvenliği ve mülkiyeti korumak için **yetkili kamu kurum ve kuruluşları**.

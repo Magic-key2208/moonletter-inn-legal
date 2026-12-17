@@ -21,7 +21,7 @@ Send an email to **v.kinzyabulatova22@gmail.com** **from the email address linke
 - Your account in Unity Authentication: email or username, password hash, Unity player ID and any linked Google/Apple sign-in
 - All cloud save data on Unity's servers: progress, letters, albums, pantry, wardrobe, decoration layout, settings and in-game profile
 - In-game currency, items and achievements (unused paid currency is not refunded, except where required by law)
-- Push notification tokens and analytics identifiers linked to your account
+- Analytics identifiers linked to your account
 
 ## What we keep, and for how long
 - Purchase/transaction records required by tax and accounting law — up to **10 years**

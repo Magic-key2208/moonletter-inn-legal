@@ -38,7 +38,7 @@ Se você não concordar com esta Política, não use os Serviços.
 - **Dados de salvamento na nuvem:** seu progresso é armazenado nos servidores da Unity Technologies por meio do **Unity Cloud Save**, vinculado ao seu ID de jogador. Isso inclui saldos de moeda virtual, cartas e progresso na história, álbuns, despensa, guarda-roupa, disposição de móveis e decoração, configurações e seu perfil no jogo (por exemplo, o apelido e o avatar que você escolher).
 - **Dados de compras:** produto, preço, moeda, data, número do pedido/transação e status. **Os pagamentos são processados pelo Google Play ou pela Apple App Store; não recebemos dados do seu cartão ou conta bancária.**
 - **Dados do aparelho e técnicos:** modelo do aparelho, sistema operacional e versão, idioma, fuso horário, versão do app, endereço IP (para estimar país/região), registros de falhas e desempenho.
-- **Identificadores:** ID de jogador da Unity, ID de instalação, ID de instância de análise, token de notificações push e, quando permitido, o identificador de publicidade (ID de publicidade do Google no Android, IDFA no iOS — no iOS somente se você permitir o rastreamento no aviso App Tracking Transparency).
+- **Identificadores:** ID de jogador da Unity, ID de instalação, ID de instância de análise e, quando permitido, o identificador de publicidade (ID de publicidade do Google no Android, IDFA no iOS — no iOS somente se você permitir o rastreamento no aviso App Tracking Transparency).
 - **Dados de uso e análise:** sessões, telas vistas, capítulos iniciados e concluídos, anúncios assistidos e eventos semelhantes no jogo.
 - **Dados de publicidade:** informações sobre os anúncios premiados que você escolhe assistir (exibição, conclusão, recompensa concedida), coletadas por nós e por nossos parceiros de publicidade.
 
@@ -54,7 +54,6 @@ Se você não concordar com esta Política, não use os Serviços.
 | Exibir anúncios premiados e conceder recompensas | Dados de publicidade, identificadores, dados do aparelho | Contrato (concessão da recompensa); consentimento para anúncios personalizados quando exigido |
 | Publicidade personalizada e medição de anúncios | ID de publicidade, dados do aparelho e de uso | Consentimento (LGPD 7, I; RGPD 6(1)(a)) quando exigido por lei; você pode revogá-lo a qualquer momento |
 | Análise, balanceamento do jogo, correção de erros e falhas | Dados de uso, do aparelho e de falhas | Legítimo interesse (melhorar o Jogo); consentimento quando a lei local exigir |
-| Notificações push (novos capítulos, eventos, recompensas) | Token push, configurações | Consentimento (permissão do sistema); você pode desativá-las a qualquer momento |
 | Suporte ao usuário | Pedidos de suporte, dados da conta | Contrato; legítimo interesse |
 | Segurança, prevenção de abusos, cumprimento dos Termos | Conta, aparelho, uso | Legítimo interesse; obrigação legal |
 | Cumprimento da lei e de pedidos legais de autoridades | Conforme necessário | Obrigação legal |
@@ -83,7 +82,6 @@ O Jogo exibe **apenas anúncios em vídeo premiados, e somente quando você esco
 | Google Play Billing / Apple App Store (via Unity In-App Purchasing) | Pagamentos e reembolsos | https://policies.google.com/privacy · https://www.apple.com/legal/privacy/ |
 | Unity Ads e mediação Unity LevelPlay (Unity Technologies / ironSource) | Anúncios premiados, mediação, limite de frequência, prevenção de fraude, medição | https://unity.com/legal/game-player-and-app-user-privacy-policy |
 | Redes de anúncios conectadas pela mediação LevelPlay (a lista pode mudar; atualmente: Unity Ads e ironSource Ads, ambas da Unity) | Anúncios premiados | Ver a política de cada rede |
-| Google Firebase Cloud Messaging / Apple Push Notification service | Envio de notificações push | https://firebase.google.com/support/privacy · https://www.apple.com/legal/privacy/ |
 
 - **Parceiros de publicidade** que atuam como controladores independentes e podem coletar dados por meio de seus SDKs, conforme a seção 4 e suas próprias políticas.
 - **Autoridades**, quando exigido por lei ou para proteger direitos, segurança e propriedade.

@@ -38,7 +38,7 @@ Bu Kullanım Koşulları («Koşullar»), **Moonletter Inn** mobil oyunu («Oyun
 
 4.1. Oyun; oyun içinde kazanılabilen, ödüllü reklamlarla elde edilebilen veya satın alınabilen sanal para (Jetonlar, Kalpler ve Anahtarlar) ve sanal eşyalar («Sanal İçerik») sunabilir.
 4.2. Sanal İçerik satılmaz, lisanslanır. **Gerçek dünyada parasal değeri yoktur**; Oyun dışında para, mal veya hizmetle değiştirilemez, hesaplar arasında aktarılamaz veya satılamaz.
-4.3. Satın almalar Google Play veya Apple App Store üzerinden yapılır ve bunların koşullarına ve iade politikalarına tabidir. Fiyat, satın almadan önce mağazada gösterilir ve vergileri içerebilir.
+4.3. Satın almalar Google Play veya Apple App Store üzerinden yapılır ve bunların koşullarına ve iade politikalarına tabidir. Fiyatlar her ülke için ayrı belirlenir, satın almadan önce mağazada yerel para biriminizde gösterilir ve vergileri içerebilir.
 4.4. **Cayma hakkı:** Mesafeli Sözleşmeler Yönetmeliği uyarınca, elektronik ortamda anında ifa edilen hizmetlerde ve tüketiciye anında teslim edilen gayri maddi mallarda cayma hakkı bulunmaz. Satın almayı onaylayarak dijital içeriğin hemen teslim edilmesini istediğinizi ve teslimatın başlamasıyla cayma hakkınızı kaybettiğinizi kabul edersiniz.
 4.5. Kanun veya mağaza politikası aksini gerektirmedikçe, hesabınızın silinmesi veya kapatılması dahil, tüm satın almalar kesindir ve iade edilmez. Bir satın alma teslim edilmediyse sipariş numaranızla birlikte **v.kinzyabulatova22@gmail.com** adresine yazın.
 4.6. Sanal İçeriği değiştirebilir, yeniden dengeleyebilir veya sonlandırabiliriz. Oyunu sonlandırırsak bunu Oyunda makul bir süre önceden bildiririz ve kanunun gerektirdiği hâllerde kullanılmamış ücretli para için çözüm sunarız.

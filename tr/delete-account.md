@@ -21,7 +21,7 @@ Geliştirici: **Viktoriia Kinziabulatova** · Uygulama: **Moonletter Inn**
 - Unity Authentication’daki hesabınız: e-posta veya kullanıcı adı, şifre özeti, Unity oyuncu kimliği ve varsa bağlı Google/Apple girişi
 - Unity sunucularındaki tüm bulut kaydı verileri: ilerleme, mektuplar, albümler, kiler, gardırop, dekor yerleşimi, ayarlar ve oyun içi profil
 - Oyun içi para, eşyalar ve başarımlar (kullanılmamış ücretli para, kanunun zorunlu kıldığı durumlar dışında iade edilmez)
-- Hesabınıza bağlı anlık bildirim jetonları ve analitik tanımlayıcılar
+- Hesabınıza bağlı analitik tanımlayıcılar
 
 ## Neler saklanır ve ne kadar süreyle
 - Vergi ve muhasebe mevzuatının gerektirdiği satın alma/işlem kayıtları — en fazla **10 yıl**

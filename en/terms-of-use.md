@@ -36,7 +36,7 @@ These Terms of Use ("Terms") are an agreement between you and **Viktoriia Kinzia
 
 4.1. The Game may offer virtual currency (Tokens, Hearts and Keys) and virtual items ("Virtual Content"), obtainable through gameplay, rewarded ads or purchase.
 4.2. Virtual Content is licensed, not sold. It has **no real-world monetary value**, cannot be exchanged for real money, goods or services outside the Game, and cannot be transferred between accounts or sold.
-4.3. Purchases are made through Google Play or the Apple App Store and are subject to their terms and refund policies. Prices are shown in the store before you buy and may include taxes.
+4.3. Purchases are made through Google Play or the Apple App Store and are subject to their terms and refund policies. Prices are set for each country and shown in the store in your local currency before you buy, and may include taxes.
 4.4. **Right of withdrawal (EEA/UK consumers):** by confirming a purchase you request immediate delivery of the digital content and acknowledge that you lose your 14-day right of withdrawal once delivery begins.
 4.5. Except as required by law or by store policy, all purchases are final and non-refundable, including when your account is deleted or terminated. If a purchase was not delivered, contact **v.kinzyabulatova22@gmail.com** with your order ID.
 4.6. We may change, rebalance or discontinue Virtual Content. If we discontinue the Game, we will give reasonable notice in the Game and, where required by law, offer remedies for unused paid currency.

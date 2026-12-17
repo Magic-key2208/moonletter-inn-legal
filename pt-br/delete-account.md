@@ -21,7 +21,7 @@ Envie um e-mail para **v.kinzyabulatova22@gmail.com** **a partir do endereço vi
 - Sua conta no Unity Authentication: e-mail ou nome de usuário, hash da senha, ID de jogador da Unity e login Google/Apple vinculado, se houver
 - Todos os dados de salvamento na nuvem nos servidores da Unity: progresso, cartas, álbuns, despensa, guarda-roupa, decoração, configurações e perfil no jogo
 - Moeda virtual, itens e conquistas (moeda paga não usada não é reembolsada, salvo quando a lei exigir)
-- Tokens de notificação push e identificadores de análise ligados à conta
+- Identificadores de análise ligados à conta
 
 ## O que guardamos e por quanto tempo
 - Registros de compras exigidos pela legislação fiscal e contábil — até **10 anos**
