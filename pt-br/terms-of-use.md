@@ -16,17 +16,17 @@ Estes Termos de Uso (“Termos”) são um contrato entre você e **Viktoriia Ki
 
 ## 1. Quem pode usar
 
-1.1. Você precisa ter pelo menos **[16]** anos (ou a idade de consentimento digital do seu país, se for maior). Se tiver menos de 18 anos, você confirma que sua mãe, seu pai ou responsável leu e aceitou estes Termos, inclusive quanto a compras.
+1.1. Você precisa ter pelo menos **16** anos (ou a idade de consentimento digital do seu país, se for maior). Se tiver menos de 18 anos, você confirma que sua mãe, seu pai ou responsável leu e aceitou estes Termos, inclusive quanto a compras.
 1.2. O Jogo tem histórias românticas, mas não tem conteúdo sexual explícito.
 1.3. Você não pode usar os Serviços se a lei aplicável o proibir.
 
 ## 2. Sua conta
 
-2.1. Você pode jogar como convidado ou criar uma conta com e-mail ou nome de usuário e senha. O login com Google e Apple está previsto e será adicionado depois. O login e o armazenamento do progresso são fornecidos pelo Unity Gaming Services (Unity Technologies). Forneça informações corretas e mantenha sua senha em sigilo.
+2.1. Você pode jogar como convidado, criar uma conta com e-mail ou nome de usuário e senha, ou entrar com Google ou Apple. O login e o armazenamento do progresso são fornecidos pelo Unity Gaming Services (Unity Technologies). Forneça informações corretas e mantenha sua senha em sigilo.
 2.2. Você é responsável por toda a atividade na sua conta. Avise-nos imediatamente em **v.kinzyabulatova22@gmail.com** se suspeitar de acesso não autorizado.
 2.3. Uma pessoa, uma conta. A conta é pessoal e não pode ser vendida, transferida ou compartilhada.
 2.4. Você pode excluir sua conta a qualquer momento no Jogo (*Perfil → Excluir conta*) ou como descrito na [página de exclusão de conta](delete-account.md).
-2.5. **Modo convidado.** Você pode jogar como convidado, sem dados de login. Seu progresso de convidado é salvo nos servidores da Unity sob um ID de jogador anônimo, mas a chave desse perfil fica somente no seu aparelho: se você desinstalar o Jogo, apagar os dados dele, perder ou trocar de aparelho antes de vincular um e-mail, nome de usuário ou (quando disponível) conta Google/Apple, o perfil de convidado e seu progresso, moeda e compras não podem ser recuperados. Para manter o progresso entre aparelhos, vincule dados de login ao seu perfil de convidado no Jogo; o progresso ficará nessa conta.
+2.5. **Modo convidado.** Você pode jogar como convidado, sem dados de login. Seu progresso de convidado é salvo nos servidores da Unity sob um ID de jogador anônimo, mas a chave desse perfil fica somente no seu aparelho: se você desinstalar o Jogo, apagar os dados dele, perder ou trocar de aparelho antes de vincular um e-mail, nome de usuário ou conta Google/Apple, o perfil de convidado e seu progresso, moeda e compras não podem ser recuperados. Para manter o progresso entre aparelhos, vincule dados de login ao seu perfil de convidado no Jogo; o progresso ficará nessa conta.
 
 ## 3. Licença
 
@@ -76,7 +76,7 @@ Na máxima extensão permitida por lei, os Serviços são fornecidos “no estad
 
 ## 10. Limitação de responsabilidade
 
-Na máxima extensão permitida por lei, não respondemos por danos indiretos, incidentais, especiais, consequenciais ou punitivos, nem por perda de dados, lucros ou reputação. Nossa responsabilidade total por qualquer reclamação relacionada aos Serviços fica limitada ao maior valor entre o que você nos pagou nos 12 meses anteriores à reclamação e [USD 50]. Esses limites não se aplicam a morte ou lesão corporal causada por negligência, a fraude, a dolo ou a qualquer outra responsabilidade que a lei não permita limitar, nem afastam os direitos do Código de Defesa do Consumidor.
+Na máxima extensão permitida por lei, não respondemos por danos indiretos, incidentais, especiais, consequenciais ou punitivos, nem por perda de dados, lucros ou reputação. Nossa responsabilidade total por qualquer reclamação relacionada aos Serviços fica limitada ao maior valor entre o que você nos pagou nos 12 meses anteriores à reclamação e USD 50. Esses limites não se aplicam a morte ou lesão corporal causada por negligência, a fraude, a dolo ou a qualquer outra responsabilidade que a lei não permita limitar, nem afastam os direitos do Código de Defesa do Consumidor.
 
 ## 11. Termos adicionais da Apple App Store
 
@@ -101,7 +101,7 @@ Se você baixou o Jogo na Apple App Store:
 
 ## 13. Alterações destes Termos
 
-Podemos atualizar estes Termos. Publicaremos a nova versão aqui e mudaremos a data de “Última atualização”. Mudanças relevantes serão avisadas no Jogo com pelo menos [15] dias de antecedência, quando razoavelmente possível. Se continuar usando os Serviços depois que as mudanças entrarem em vigor, você aceita os Termos atualizados; se não concordar, deve parar de usar os Serviços e pode excluir sua conta.
+Podemos atualizar estes Termos. Publicaremos a nova versão aqui e mudaremos a data de “Última atualização”. Mudanças relevantes serão avisadas no Jogo com pelo menos 15 dias de antecedência, quando razoavelmente possível. Se continuar usando os Serviços depois que as mudanças entrarem em vigor, você aceita os Termos atualizados; se não concordar, deve parar de usar os Serviços e pode excluir sua conta.
 
 ## 14. Disposições gerais
 

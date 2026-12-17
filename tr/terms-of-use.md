@@ -16,17 +16,17 @@ Bu Kullanım Koşulları («Koşullar»), **Moonletter Inn** mobil oyunu («Oyun
 
 ## 1. Kimler kullanabilir
 
-1.1. Hizmetleri kullanmak için en az **[16]** yaşında (veya ülkenizdeki dijital rıza yaşı daha yüksekse o yaşta) olmalısınız. 18 yaşından küçükseniz, ebeveyninizin veya yasal temsilcinizin satın almalar dahil bu Koşulları incelediğini ve kabul ettiğini onaylarsınız.
+1.1. Hizmetleri kullanmak için en az **16** yaşında (veya ülkenizdeki dijital rıza yaşı daha yüksekse o yaşta) olmalısınız. 18 yaşından küçükseniz, ebeveyninizin veya yasal temsilcinizin satın almalar dahil bu Koşulları incelediğini ve kabul ettiğini onaylarsınız.
 1.2. Oyunda romantik hikâyeler vardır ancak müstehcen cinsel içerik yoktur.
 1.3. Yürürlükteki hukuk tarafından yasaklanmışsanız Hizmetleri kullanamazsınız.
 
 ## 2. Hesabınız
 
-2.1. Misafir olarak oynayabilir veya e-posta ya da kullanıcı adı ve şifre ile hesap oluşturabilirsiniz. Google ve Apple ile giriş planlanmaktadır ve daha sonra eklenecektir. Giriş ve ilerleme saklama hizmetleri Unity Gaming Services (Unity Technologies) tarafından sağlanır. Doğru bilgi vermeli ve şifrenizi gizli tutmalısınız.
+2.1. Misafir olarak oynayabilir, e-posta ya da kullanıcı adı ve şifre ile hesap oluşturabilir veya Google ya da Apple ile giriş yapabilirsiniz. Giriş ve ilerleme saklama hizmetleri Unity Gaming Services (Unity Technologies) tarafından sağlanır. Doğru bilgi vermeli ve şifrenizi gizli tutmalısınız.
 2.2. Hesabınızdaki tüm işlemlerden siz sorumlusunuz. Yetkisiz erişimden şüphelenirseniz hemen **v.kinzyabulatova22@gmail.com** adresine bildirin.
 2.3. Bir kişi, bir hesap. Hesaplar kişiseldir; satılamaz, devredilemez veya paylaşılamaz.
 2.4. Hesabınızı istediğiniz zaman Oyunda (*Profil → Hesabı sil*) veya [hesap silme sayfasında](delete-account.md) açıklandığı şekilde silebilirsiniz.
-2.5. **Misafir modu.** Giriş bilgisi girmeden misafir olarak oynayabilirsiniz. Misafir ilerlemeniz anonim bir oyuncu kimliği altında Unity sunucularına kaydedilir, ancak misafir profilinin anahtarı yalnızca cihazınızda tutulur: e-posta, kullanıcı adı veya (kullanılabilir olduğunda) Google/Apple hesabı bağlamadan önce Oyunu kaldırırsanız, verilerini silerseniz, cihazınızı kaybeder veya değiştirirseniz misafir profili ve ilerlemesi, parası ve satın almaları geri yüklenemez. İlerlemenizi cihazlar arasında korumak için Oyunda misafir profilinize giriş bilgileri bağlayın; ilerlemeniz bu hesapta kalır.
+2.5. **Misafir modu.** Giriş bilgisi girmeden misafir olarak oynayabilirsiniz. Misafir ilerlemeniz anonim bir oyuncu kimliği altında Unity sunucularına kaydedilir, ancak misafir profilinin anahtarı yalnızca cihazınızda tutulur: e-posta, kullanıcı adı veya Google/Apple hesabı bağlamadan önce Oyunu kaldırırsanız, verilerini silerseniz, cihazınızı kaybeder veya değiştirirseniz misafir profili ve ilerlemesi, parası ve satın almaları geri yüklenemez. İlerlemenizi cihazlar arasında korumak için Oyunda misafir profilinize giriş bilgileri bağlayın; ilerlemeniz bu hesapta kalır.
 
 ## 3. Lisans
 
@@ -76,7 +76,7 @@ Hukukun izin verdiği azami ölçüde Hizmetler, satılabilirlik, belirli bir am
 
 ## 10. Sorumluluğun sınırlandırılması
 
-Hukukun izin verdiği azami ölçüde dolaylı, arızi, özel, sonuç olarak doğan veya cezai zararlardan ya da veri, kâr veya itibar kaybından sorumlu değiliz. Hizmetlerle ilgili herhangi bir talep için toplam sorumluluğumuz, talepten önceki 12 ayda bize ödediğiniz tutar ile [50 ABD doları] tutarından hangisi yüksekse onunla sınırlıdır. Bu sınırlamalar ağır kusur, kast, hile, hayat veya vücut bütünlüğüne verilen zarar ve kanunen sınırlanamayan diğer sorumluluklar için geçerli değildir.
+Hukukun izin verdiği azami ölçüde dolaylı, arızi, özel, sonuç olarak doğan veya cezai zararlardan ya da veri, kâr veya itibar kaybından sorumlu değiliz. Hizmetlerle ilgili herhangi bir talep için toplam sorumluluğumuz, talepten önceki 12 ayda bize ödediğiniz tutar ile 50 ABD doları tutarından hangisi yüksekse onunla sınırlıdır. Bu sınırlamalar ağır kusur, kast, hile, hayat veya vücut bütünlüğüne verilen zarar ve kanunen sınırlanamayan diğer sorumluluklar için geçerli değildir.
 
 ## 11. Apple App Store ek koşulları
 
@@ -101,7 +101,7 @@ Oyunu Apple App Store’dan indirdiyseniz:
 
 ## 13. Bu Koşullardaki değişiklikler
 
-Bu Koşulları güncelleyebiliriz. Yeni sürümü burada yayımlar ve «Son güncelleme» tarihini değiştiririz. Önemli değişiklikleri, makul ölçüde mümkün olduğunda yürürlüğe girmeden en az [15] gün önce Oyunda bildiririz. Değişiklikler yürürlüğe girdikten sonra Hizmetleri kullanmaya devam ederseniz güncel Koşulları kabul etmiş olursunuz; kabul etmiyorsanız Hizmetleri kullanmayı bırakmalı ve dilerseniz hesabınızı silmelisiniz.
+Bu Koşulları güncelleyebiliriz. Yeni sürümü burada yayımlar ve «Son güncelleme» tarihini değiştiririz. Önemli değişiklikleri, makul ölçüde mümkün olduğunda yürürlüğe girmeden en az 15 gün önce Oyunda bildiririz. Değişiklikler yürürlüğe girdikten sonra Hizmetleri kullanmaya devam ederseniz güncel Koşulları kabul etmiş olursunuz; kabul etmiyorsanız Hizmetleri kullanmayı bırakmalı ve dilerseniz hesabınızı silmelisiniz.
 
 ## 14. Çeşitli hükümler
 

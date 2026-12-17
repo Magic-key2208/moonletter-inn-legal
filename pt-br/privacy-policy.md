@@ -23,16 +23,15 @@ Se você não concordar com esta Política, não use os Serviços.
 | Controladora | Viktoriia Kinziabulatova (desenvolvedora independente, pessoa física) |
 | País | Turquia |
 | Contato / canal do encarregado | v.kinzyabulatova22@gmail.com |
-| Representante na UE (art. 27 do RGPD) | [NOME E ENDEREÇO, se necessário, ou remover] |
 
 ## 2. Dados que coletamos
 
 ### 2.1 Dados que você nos fornece
 - **Dados da conta (login com e-mail ou nome de usuário):** seu e-mail ou nome de usuário e senha. O login é fornecido pelo **Unity Authentication** (Unity Technologies); as senhas são guardadas apenas em forma de hash e nunca as vemos em texto simples. Cada jogador, inclusive o convidado, recebe um **ID de jogador da Unity**.
-- **Dados da conta (login com Google ou Apple — previsto):** quando essa opção estiver disponível e você a usar, receberemos o identificador da sua conta Google ou Apple e, se você permitir, seu e-mail e nome. Nunca recebemos sua senha do Google ou da Apple.
+- **Dados da conta (login com Google ou Apple):** se você entrar com Google ou Apple, recebemos o identificador da sua conta Google ou Apple e, se você permitir, seu e-mail e nome. Nunca recebemos sua senha do Google ou da Apple.
 - **Pedidos de suporte:** o conteúdo das mensagens que você nos envia e seus dados de contato.
 - **Confirmação de idade:** sua resposta à pergunta de idade exibida antes do cadastro (não pedimos documentos).
-- **Modo convidado:** você pode jogar sem informar e-mail, nome de usuário ou senha. O Jogo cria um perfil anônimo no Unity Authentication com um ID de jogador aleatório, e seu progresso é salvo nos servidores da Unity sob esse ID (veja Salvamento na nuvem abaixo). A chave desse perfil anônimo fica **somente no seu aparelho**: se você desinstalar o Jogo, apagar os dados dele ou trocar de aparelho antes de vincular um e-mail, nome de usuário ou (quando disponível) conta Google/Apple, o perfil de convidado não pode ser recuperado e o progresso será perdido. Você pode vincular dados de login ao perfil de convidado a qualquer momento para manter o progresso. Os dados do aparelho, de uso e de publicidade descritos na seção 2.2 também são coletados no modo convidado.
+- **Modo convidado:** você pode jogar sem informar e-mail, nome de usuário ou senha. O Jogo cria um perfil anônimo no Unity Authentication com um ID de jogador aleatório, e seu progresso é salvo nos servidores da Unity sob esse ID (veja Salvamento na nuvem abaixo). A chave desse perfil anônimo fica **somente no seu aparelho**: se você desinstalar o Jogo, apagar os dados dele ou trocar de aparelho antes de vincular um e-mail, nome de usuário ou conta Google/Apple, o perfil de convidado não pode ser recuperado e o progresso será perdido. Você pode vincular dados de login ao perfil de convidado a qualquer momento para manter o progresso. Os dados do aparelho, de uso e de publicidade descritos na seção 2.2 também são coletados no modo convidado.
 
 ### 2.2 Dados coletados automaticamente
 - **Dados do jogo:** progresso, escolhas na história, salvamentos, configurações, saldo de moeda virtual, itens e conquistas.
@@ -70,7 +69,7 @@ O Jogo exibe **apenas anúncios em vídeo premiados, e somente quando você esco
 - **No Brasil**, em conformidade com o Estatuto Digital da Criança e do Adolescente (Lei nº 15.211/2025), usuários com menos de 18 anos e usuários cuja idade não sabemos **nunca** recebem anúncios personalizados.
 - No iOS, o IDFA só é usado se você permitir o rastreamento no aviso App Tracking Transparency.
 - Você pode redefinir ou excluir o ID de publicidade ou desativar anúncios personalizados nas configurações do aparelho (Android: *Configurações → Google → Anúncios*; iOS: *Ajustes → Privacidade e Segurança → Rastreamento*).
-- Você pode mudar suas escolhas de privacidade de anúncios a qualquer momento no Jogo: *Configurações → Privacidade*. [CONFIRMAR QUE ESTE MENU EXISTE]
+- Você pode mudar suas escolhas de privacidade de anúncios a qualquer momento no Jogo: *Configurações → Privacidade*.
 
 ## 5. Com quem compartilhamos dados
 
@@ -80,11 +79,11 @@ O Jogo exibe **apenas anúncios em vídeo premiados, e somente quando você esco
 
 | Prestador | Finalidade | Política de privacidade |
 |---|---|---|
-| Unity Technologies — Unity Gaming Services (Unity Authentication, Unity Cloud Save) | Login (convidado, e-mail/nome de usuário e senha, depois Google/Apple), armazenamento e sincronização do progresso nos servidores | https://unity.com/legal/game-player-and-app-user-privacy-policy |
-| Google Play Billing / Apple App Store | Pagamentos e reembolsos | https://policies.google.com/privacy · https://www.apple.com/legal/privacy/ |
+| Unity Technologies — Unity Gaming Services (Unity Authentication, Unity Cloud Save) | Login (convidado, e-mail/nome de usuário e senha, Google, Apple), armazenamento e sincronização do progresso nos servidores | https://unity.com/legal/game-player-and-app-user-privacy-policy |
+| Google Play Billing / Apple App Store (via Unity In-App Purchasing) | Pagamentos e reembolsos | https://policies.google.com/privacy · https://www.apple.com/legal/privacy/ |
 | Unity Ads e mediação Unity LevelPlay (Unity Technologies / ironSource) | Anúncios premiados, mediação, limite de frequência, prevenção de fraude, medição | https://unity.com/legal/game-player-and-app-user-privacy-policy |
 | Redes de anúncios conectadas pela mediação LevelPlay (a lista pode mudar; atualmente: Unity Ads e ironSource Ads, ambas da Unity) | Anúncios premiados | Ver a política de cada rede |
-| [OUTROS SDKs, se houver] | [FINALIDADE] | [LINK] |
+| Google Firebase Cloud Messaging / Apple Push Notification service | Envio de notificações push | https://firebase.google.com/support/privacy · https://www.apple.com/legal/privacy/ |
 
 - **Parceiros de publicidade** que atuam como controladores independentes e podem coletar dados por meio de seus SDKs, conforme a seção 4 e suas próprias políticas.
 - **Autoridades**, quando exigido por lei ou para proteger direitos, segurança e propriedade.
@@ -92,16 +91,16 @@ O Jogo exibe **apenas anúncios em vídeo premiados, e somente quando você esco
 
 ## 6. Transferência internacional
 
-Nossos prestadores podem tratar dados fora do seu país, incluindo nos Estados Unidos, na União Europeia e na Turquia. Para dados do Brasil, as transferências seguem o art. 33 da LGPD e a Resolução CD/ANPD nº 19/2024 (cláusulas-padrão contratuais ou outro mecanismo válido). Para dados do EEE (incluindo Portugal), usamos Cláusulas Contratuais-Tipo ou outro mecanismo legal. [VERIFICAR COM ADVOGADO] O Unity Gaming Services armazena dados de login e de salvamento na nuvem em servidores da Unity Technologies e de seus suboperadores (provedores de hospedagem em nuvem), que podem estar nos Estados Unidos, na União Europeia ou em outros países; a Unity atua como nossa operadora conforme seus termos de tratamento de dados.
+Nossos prestadores, principalmente Unity Technologies, Google e Apple, tratam dados em servidores que podem estar fora do seu país, incluindo nos Estados Unidos, na União Europeia e na Turquia. Só transferimos dados para o exterior com garantias adequadas: para dados do Brasil, conforme o art. 33 da LGPD e as cláusulas-padrão contratuais aprovadas pela Resolução CD/ANPD nº 19/2024; para dados do EEE (incluindo Portugal), do Reino Unido e da Suíça, com base em decisões de adequação (incluindo o EU–US Data Privacy Framework, quando o destinatário for certificado) ou Cláusulas Contratuais-Tipo; para outros países, com os mecanismos ou o consentimento exigidos pela lei local. A Unity atua como nossa operadora conforme seus termos de tratamento de dados, que incluem essas garantias.
 
 ## 7. Por quanto tempo guardamos os dados
 
-- **Conta e dados na nuvem:** enquanto a conta (inclusive um perfil de convidado) existir. Após a exclusão, o ID de jogador da Unity e todos os dados de salvamento na nuvem são apagados dos servidores da Unity, e eventuais cópias restantes são apagadas ou anonimizadas em até **[30] dias**, salvo as exceções abaixo.
-- **Registros de compras:** pelo prazo exigido pela legislação fiscal e contábil (geralmente [5–10] anos), mesmo após a exclusão da conta.
-- **Dados de análise:** até [14] meses de forma identificável; depois são apagados ou agregados.
-- **Registros de falhas:** até [90] dias.
-- **Mensagens de suporte:** até [2] anos após o encerramento do pedido.
-- **Backups:** dados apagados podem permanecer em backups criptografados por até [30] dias adicionais.
+- **Conta e dados na nuvem:** enquanto a conta (inclusive um perfil de convidado) existir. Após a exclusão, o ID de jogador da Unity e todos os dados de salvamento na nuvem são apagados dos servidores da Unity, e eventuais cópias restantes são apagadas ou anonimizadas em até **30 dias**, salvo as exceções abaixo.
+- **Registros de compras:** pelo prazo exigido pela legislação fiscal e contábil (geralmente 10 anos), mesmo após a exclusão da conta.
+- **Dados de análise:** até 14 meses de forma identificável; depois são apagados ou agregados.
+- **Registros de falhas:** até 90 dias.
+- **Mensagens de suporte:** até 2 anos após o encerramento do pedido.
+- **Backups:** dados apagados podem permanecer em backups criptografados por até 30 dias adicionais.
 - **Perfis de convidado inativos:** perfis de convidado sem uso por **24 meses** e sem dados de login vinculados são apagados junto com seus dados na nuvem.
 
 ## 8. Como excluir sua conta
@@ -122,11 +121,11 @@ Você pode solicitar a qualquer momento: confirmação da existência de tratame
 Você tem direito de acesso, retificação, apagamento, limitação do tratamento, portabilidade, oposição (incluindo ao tratamento baseado em interesses legítimos) e de retirar o consentimento a qualquer momento. Pode apresentar reclamação à Comissão Nacional de Proteção de Dados (CNPD) ou à autoridade do seu país.
 
 ### 9.3 Como exercer
-Escreva para **v.kinzyabulatova22@gmail.com**. Podemos precisar confirmar sua identidade (por exemplo, pedindo que escreva do e-mail da conta). Respondemos no prazo legal (em regra até 15 dias pela LGPD e até 30 dias pelo RGPD). Não discriminamos você por exercer seus direitos. Residentes de outras regiões (por exemplo, Califórnia/CCPA) podem consultar a [versão em inglês](../en/privacy-policy.md).
+Escreva para **v.kinzyabulatova22@gmail.com**. Podemos precisar confirmar sua identidade (por exemplo, pedindo que escreva do e-mail da conta). Respondemos no prazo legal (em regra até 15 dias pela LGPD e até 30 dias pelo RGPD). Não discriminamos você por exercer seus direitos. Residentes de outras regiões (por exemplo, Califórnia/CCPA) podem consultar a [versão em inglês](../en/privacy-policy.md). O Jogo não é distribuído na Federação Russa nem na China continental.
 
 ## 10. Crianças e adolescentes
 
-O Jogo é destinado a pessoas com **[16]** anos ou mais e não é direcionado a crianças. Não coletamos intencionalmente dados de crianças menores de 13 anos (ou abaixo da idade de consentimento digital do seu país — até 16 anos no EEE). Uma verificação de idade é exibida antes do cadastro. Se soubermos que coletamos dados de alguém abaixo da idade permitida, apagaremos esses dados. Responsáveis podem escrever para **v.kinzyabulatova22@gmail.com**.
+O Jogo é destinado a pessoas com **16** anos ou mais e não é direcionado a crianças. Não coletamos intencionalmente dados de crianças menores de 13 anos (ou abaixo da idade de consentimento digital do seu país — até 16 anos no EEE). Uma verificação de idade é exibida antes do cadastro. Se soubermos que coletamos dados de alguém abaixo da idade permitida, apagaremos esses dados. Responsáveis podem escrever para **v.kinzyabulatova22@gmail.com**.
 
 ## 11. Segurança
 

@@ -14,17 +14,17 @@ These Terms of Use ("Terms") are an agreement between you and **Viktoriia Kinzia
 
 ## 1. Eligibility
 
-1.1. You must be at least **[16]** years old (or the age of digital consent in your country, if higher) to use the Services. If you are under 18 (or the age of majority where you live), you confirm that a parent or legal guardian has reviewed and agreed to these Terms, including any purchases.
+1.1. You must be at least **16** years old (or the age of digital consent in your country, if higher) to use the Services. If you are under 18 (or the age of majority where you live), you confirm that a parent or legal guardian has reviewed and agreed to these Terms, including any purchases.
 1.2. The Game contains romantic storylines but no sexually explicit content.
 1.3. You may not use the Services if you are barred from doing so under applicable law.
 
 ## 2. Your account
 
-2.1. You can play as a guest or create an account with an email or username and a password. Sign-in with Google and Apple is planned and will be added later. Sign-in and progress storage are provided by Unity Gaming Services (Unity Technologies). You must provide accurate information and keep your password confidential.
+2.1. You can play as a guest or create an account with an email or username and a password, or sign in with Google or Apple. Sign-in and progress storage are provided by Unity Gaming Services (Unity Technologies). You must provide accurate information and keep your password confidential.
 2.2. You are responsible for all activity under your account. Tell us immediately at **v.kinzyabulatova22@gmail.com** if you suspect unauthorised access.
 2.3. One person, one account. Accounts are personal and may not be sold, transferred or shared.
 2.4. You may delete your account at any time in the Game (*Profile → Delete account*) or as described on our [account deletion page](delete-account.md).
-2.5. **Guest mode.** You may play as a guest without entering sign-in details. Your guest progress is saved on Unity's servers under an anonymous player ID, but the key to that guest profile is kept only on your device: if you uninstall the Game, clear its data, lose or change your device before linking an email, username or (when available) Google/Apple account, the guest profile and its progress, currency and purchases cannot be recovered. To keep your progress across devices, link sign-in details to your guest profile in the Game; your progress will stay with that account.
+2.5. **Guest mode.** You may play as a guest without entering sign-in details. Your guest progress is saved on Unity's servers under an anonymous player ID, but the key to that guest profile is kept only on your device: if you uninstall the Game, clear its data, lose or change your device before linking an email, username or Google/Apple account, the guest profile and its progress, currency and purchases cannot be recovered. To keep your progress across devices, link sign-in details to your guest profile in the Game; your progress will stay with that account.
 
 ## 3. Licence
 
@@ -74,7 +74,7 @@ To the maximum extent permitted by law, the Services are provided "as is" and "a
 
 ## 10. Limitation of liability
 
-To the maximum extent permitted by law, we are not liable for indirect, incidental, special, consequential or punitive damages, or for loss of data, profits or goodwill. Our total liability for any claim relating to the Services is limited to the greater of the amount you paid us in the 12 months before the claim or [USD 50]. These limits do not apply to liability for death or personal injury caused by negligence, fraud, wilful misconduct, or any other liability that cannot be limited by law.
+To the maximum extent permitted by law, we are not liable for indirect, incidental, special, consequential or punitive damages, or for loss of data, profits or goodwill. Our total liability for any claim relating to the Services is limited to the greater of the amount you paid us in the 12 months before the claim or USD 50. These limits do not apply to liability for death or personal injury caused by negligence, fraud, wilful misconduct, or any other liability that cannot be limited by law.
 
 ## 11. Apple App Store additional terms
 
@@ -101,7 +101,7 @@ If you downloaded the Game from the Apple App Store:
 
 ## 13. Changes to these Terms
 
-We may update these Terms. We will post the new version here and update the "Last updated" date. For material changes we will notify you in the Game at least [15] days before they take effect, where reasonably possible. If you continue using the Services after the changes take effect, you accept the updated Terms; if you do not agree, you must stop using the Services and may delete your account.
+We may update these Terms. We will post the new version here and update the "Last updated" date. For material changes we will notify you in the Game at least 15 days before they take effect, where reasonably possible. If you continue using the Services after the changes take effect, you accept the updated Terms; if you do not agree, you must stop using the Services and may delete your account.
 
 ## 14. Miscellaneous
 

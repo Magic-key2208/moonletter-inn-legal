@@ -21,17 +21,15 @@ If you do not agree with this Policy, please do not use the Services.
 | Controller | Viktoriia Kinziabulatova (individual developer) |
 | Country | Türkiye |
 | Privacy contact | v.kinzyabulatova22@gmail.com |
-| EU representative (Art. 27 GDPR) | [NAME AND ADDRESS, if required, or remove] |
-| UK representative | [NAME AND ADDRESS, if required, or remove] |
 
 ## 2. Data we collect
 
 ### 2.1 Data you give us
 - **Account data (sign-in with email or username):** your email address or username and password. Sign-in is provided by **Unity Authentication** (Unity Technologies); passwords are stored only in hashed form and we never see them in plain text. Each player, including a guest, receives a **Unity player ID**.
-- **Account data (Google or Apple sign-in — planned):** when this option becomes available and you use it, we will receive your Google or Apple account identifier and, if you allow it, your email address and name. We never receive your Google or Apple password.
+- **Account data (Google or Apple sign-in):** if you sign in with Google or Apple, we receive your Google or Apple account identifier and, if you allow it, your email address and name. We never receive your Google or Apple password.
 - **Support requests:** the content of messages you send us and your contact details.
 - **Age confirmation:** your answer to the age check shown before sign-up (we do not ask for a document).
-- **Guest mode:** you can play without entering an email, username or password. The Game then creates an anonymous profile in Unity Authentication with a random player ID, and your progress is saved on Unity's servers under that ID (see Cloud save below). The key to this anonymous profile is kept **only on your device**: if you uninstall the Game, clear its data or change your device before linking an email, username or (when available) Google/Apple account, the guest profile cannot be recovered and its progress will be lost. You can link sign-in details to your guest profile at any time to keep your progress. Device, usage and advertising data described in Section 2.2 are collected in guest mode too.
+- **Guest mode:** you can play without entering an email, username or password. The Game then creates an anonymous profile in Unity Authentication with a random player ID, and your progress is saved on Unity's servers under that ID (see Cloud save below). The key to this anonymous profile is kept **only on your device**: if you uninstall the Game, clear its data or change your device before linking an email, username or Google/Apple account, the guest profile cannot be recovered and its progress will be lost. You can link sign-in details to your guest profile at any time to keep your progress. Device, usage and advertising data described in Section 2.2 are collected in guest mode too.
 
 ### 2.2 Data collected automatically
 - **Game data:** in-game progress, story choices, saves, settings, in-game currency balance, items and achievements.
@@ -68,7 +66,7 @@ The Game shows **rewarded video ads only when you choose to watch them** in exch
 - In the EEA, UK and Switzerland we ask for your consent through a consent management screen (Google UMP or another IAB TCF-certified CMP) before using your data for personalised ads. If you do not consent, you may still see non-personalised ads.
 - On iOS, the advertising identifier (IDFA) is used only if you allow tracking in the App Tracking Transparency prompt.
 - You can reset or delete your advertising ID or opt out of personalised ads in your device settings (Android: *Settings → Google → Ads*; iOS: *Settings → Privacy & Security → Tracking*).
-- You can change your ad privacy choices at any time in the Game: *Settings → Privacy*. [CONFIRM THIS MENU EXISTS]
+- You can change your ad privacy choices at any time in the Game: *Settings → Privacy*.
 
 ## 5. Who we share data with
 
@@ -78,11 +76,11 @@ We do **not sell** your personal data for money. We share data only with:
 
 | Provider | Purpose | Privacy policy |
 |---|---|---|
-| Unity Technologies — Unity Gaming Services (Unity Authentication, Unity Cloud Save) | Sign-in (guest, email/username and password, later Google/Apple), storing and syncing your game progress on servers | https://unity.com/legal/game-player-and-app-user-privacy-policy |
-| Google Play Billing / Apple App Store | Payments and refunds | https://policies.google.com/privacy · https://www.apple.com/legal/privacy/ |
+| Unity Technologies — Unity Gaming Services (Unity Authentication, Unity Cloud Save) | Sign-in (guest, email/username and password, Google, Apple), storing and syncing your game progress on servers | https://unity.com/legal/game-player-and-app-user-privacy-policy |
+| Google Play Billing / Apple App Store (via Unity In-App Purchasing) | Payments and refunds | https://policies.google.com/privacy · https://www.apple.com/legal/privacy/ |
 | Unity Ads and Unity LevelPlay mediation (Unity Technologies / ironSource) | Rewarded ads, ad mediation, frequency capping, fraud prevention, ad measurement | https://unity.com/legal/game-player-and-app-user-privacy-policy |
 | Ad networks connected through LevelPlay mediation (the list may change; currently: Unity Ads and ironSource Ads, both operated by Unity) | Rewarded ads | See each network's privacy policy |
-| [OTHER SDK: e.g. AppsFlyer/Adjust, backend hosting, support desk] | [PURPOSE] | [LINK] |
+| Google Firebase Cloud Messaging / Apple Push Notification service | Delivering push notifications | https://firebase.google.com/support/privacy · https://www.apple.com/legal/privacy/ |
 
 - **Advertising partners** acting as independent controllers, who may collect data via their SDKs as described in Section 4 and their own privacy policies.
 - **Authorities**, when required by law or to protect rights, safety and property.
@@ -90,16 +88,16 @@ We do **not sell** your personal data for money. We share data only with:
 
 ## 6. International transfers
 
-Our providers may process data outside your country, including in the United States. Where data from the EEA, UK or Switzerland is transferred to a country without an adequacy decision, we rely on Standard Contractual Clauses or another lawful transfer mechanism. Where local law (for example in Russia, China, Vietnam, Indonesia, Türkiye or Korea) imposes specific conditions on cross-border transfers, we take the steps that law requires, including obtaining your consent where necessary. [CHECK WITH LAWYER FOR EACH LAUNCH MARKET] Unity Gaming Services store sign-in and cloud save data on servers operated by Unity Technologies and its sub-processors (cloud hosting providers), which may be located in the United States, the European Union or other countries; Unity acts as our processor under its data processing terms.
+Our service providers, in particular Unity Technologies, Google and Apple, process data on servers that may be located outside your country, including in the United States and the European Union. We transfer personal data abroad only with appropriate safeguards: for data from the EEA, UK and Switzerland — adequacy decisions (including the EU–US Data Privacy Framework where the recipient is certified) or Standard Contractual Clauses; for data from Türkiye — the safeguards provided for in Article 9 KVKK, such as standard contracts, or your explicit consent where the law requires it; for data from Brazil — Article 33 LGPD and the standard contractual clauses approved by ANPD Resolution No. 19/2024; for other countries — the transfer mechanisms or consent required by local law. Unity acts as our processor under its data processing terms, which include these safeguards.
 
 ## 7. How long we keep data
 
-- **Account and cloud save data:** while your account (including a guest profile) exists. After you delete your account, the Unity player ID and all its cloud save data are deleted from Unity's servers, and any remaining copies are deleted or anonymised within **[30] days**, except as stated below.
-- **Purchase records:** for as long as required by tax and accounting law (usually [5–10] years), even after account deletion.
-- **Analytics data:** up to [14] months in identifiable form, then deleted or aggregated.
-- **Crash logs:** up to [90] days.
-- **Support messages:** up to [2] years after the request is closed.
-- **Backups:** deleted data may remain in encrypted backups for up to [30] additional days.
+- **Account and cloud save data:** while your account (including a guest profile) exists. After you delete your account, the Unity player ID and all its cloud save data are deleted from Unity's servers, and any remaining copies are deleted or anonymised within **30 days**, except as stated below.
+- **Purchase records:** for as long as required by tax and accounting law (usually 10 years), even after account deletion.
+- **Analytics data:** up to 14 months in identifiable form, then deleted or aggregated.
+- **Crash logs:** up to 90 days.
+- **Support messages:** up to 2 years after the request is closed.
+- **Backups:** deleted data may remain in encrypted backups for up to 30 additional days.
 - **Inactive guest profiles:** guest profiles that have not been used for **24 months** and have no linked sign-in details are deleted together with their cloud save data.
 
 ## 8. Deleting your account
@@ -126,23 +124,23 @@ To exercise your rights, email **v.kinzyabulatova22@gmail.com**. We may need to 
 
 ### 9.1 California residents (CCPA/CPRA)
 - **Categories collected in the last 12 months:** identifiers (email, user ID, device and advertising IDs, IP address); commercial information (purchase history); internet or electronic network activity (gameplay and ad interaction); approximate location derived from IP; inferences used for game personalisation. Sources and purposes are described in Sections 2–3.
-- **Sale / sharing:** we do not sell personal information for money. Allowing advertising partners to use your advertising ID for personalised ads may be considered "sharing" for cross-context behavioural advertising. You can opt out in the Game (*Settings → Privacy → Do Not Sell or Share My Personal Information*) [CONFIRM], by turning off personalised ads in device settings, or by emailing us. We honour Global Privacy Control signals where technically possible.
+- **Sale / sharing:** we do not sell personal information for money. Allowing advertising partners to use your advertising ID for personalised ads may be considered "sharing" for cross-context behavioural advertising. You can opt out in the Game (*Settings → Privacy → Do Not Sell or Share My Personal Information*), by turning off personalised ads in device settings, or by emailing us. We honour Global Privacy Control signals where technically possible.
 - **Sensitive personal information:** we do not collect or use it for inferring characteristics.
 - You may use an authorised agent to submit a request.
 - We do not knowingly sell or share personal information of consumers under 16.
 
 ### 9.2 Türkiye (KVKK)
-Under the Personal Data Protection Law No. 6698 (KVKK), the data controller is Viktoriia Kinziabulatova. Under Article 11 KVKK you may learn whether your data is processed, request information about it, learn the purpose of processing, know the third parties in Türkiye or abroad to whom it is transferred, request correction or deletion and notification of these to recipients, object to a result against you arising solely from automated analysis, and claim compensation for damage caused by unlawful processing. Send requests to **v.kinzyabulatova22@gmail.com**; we respond free of charge within 30 days. Transfers abroad (for example to service providers in the USA or EU) are made under Article 9 KVKK, using standard contracts notified to the Personal Data Protection Authority or your explicit consent where required. You may complain to the Kişisel Verileri Koruma Kurumu. [CHECK VERBİS REGISTRATION OBLIGATION]
+Under the Personal Data Protection Law No. 6698 (KVKK), the data controller is Viktoriia Kinziabulatova. Under Article 11 KVKK you may learn whether your data is processed, request information about it, learn the purpose of processing, know the third parties in Türkiye or abroad to whom it is transferred, request correction or deletion and notification of these to recipients, object to a result against you arising solely from automated analysis, and claim compensation for damage caused by unlawful processing. Send requests to **v.kinzyabulatova22@gmail.com**; we respond free of charge within 30 days. Transfers abroad (for example to service providers in the USA or EU) are made under Article 9 KVKK, using standard contracts notified to the Personal Data Protection Authority or your explicit consent where required. You may complain to the Kişisel Verileri Koruma Kurumu.
 
 ### 9.3 Brazil (LGPD)
 The controller is Viktoriia Kinziabulatova; the contact for data subjects (encarregado channel) is **v.kinzyabulatova22@gmail.com**. Under Article 18 LGPD you may request confirmation of processing, access, correction, anonymisation, blocking or deletion of unnecessary data, portability, information about sharing, information about the possibility of refusing consent and its consequences, and withdrawal of consent. You may also petition the National Data Protection Authority (ANPD). In Brazil, in line with the Digital Statute of Children and Adolescents (Law No. 15.211/2025), users under 18 and users whose age we do not know never receive personalised ads.
 
 ### 9.4 Other regions
-Residents of the EEA and Portugal (GDPR), Japan (APPI), South Korea (PIPA), Thailand (PDPA), Vietnam (Decree 13/2023), Indonesia (PDP Law), Russia (Federal Law No. 152-FZ), China (PIPL) and other countries have rights under their local laws similar to those listed above. Contact us at **v.kinzyabulatova22@gmail.com** to exercise them. [CHECK LOCAL REQUIREMENTS, e.g. data localisation in Russia, before launching in each market]
+Residents of the EEA (including Portugal), Japan (APPI), South Korea (PIPA), Thailand (PDPA), Vietnam (Decree 13/2023), Indonesia (PDP Law) and other countries have rights under their local laws similar to those listed above. Contact us at **v.kinzyabulatova22@gmail.com** to exercise them. The Game is not distributed in the Russian Federation or in mainland China.
 
 ## 10. Children
 
-The Game is intended for users aged **[16]** and over and is not directed at children. We do not knowingly collect personal data from children under 13 (or under the minimum age of digital consent in their country, which is up to 16 in the EEA). An age check is shown before account creation. If we learn that we have collected data from a child below the applicable age, we will delete it. If you believe a child has given us personal data, contact **v.kinzyabulatova22@gmail.com**.
+The Game is intended for users aged **16** and over and is not directed at children. We do not knowingly collect personal data from children under 13 (or under the minimum age of digital consent in their country, which is up to 16 in the EEA). An age check is shown before account creation. If we learn that we have collected data from a child below the applicable age, we will delete it. If you believe a child has given us personal data, contact **v.kinzyabulatova22@gmail.com**.
 
 ## 11. Security
 
